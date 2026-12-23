@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_shared_features",
+  "info": {
+    "displayName": "Judul dan teks",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul"
+        },
+        "list": {
+          "label": "Judul"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks"
+        },
+        "list": {
+          "label": "Teks"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

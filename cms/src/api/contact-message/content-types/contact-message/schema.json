@@ -1,0 +1,131 @@
+{
+  "kind": "collectionType",
+  "collectionName": "contact_messages",
+  "info": {
+    "singularName": "contact-message",
+    "pluralName": "contact-messages",
+    "displayName": "Pesan Masuk"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "config": {
+    "metadatas": {
+      "name": {
+        "edit": {
+          "label": "Nama"
+        },
+        "list": {
+          "label": "Nama"
+        }
+      },
+      "company": {
+        "edit": {
+          "label": "Perusahaan"
+        },
+        "list": {
+          "label": "Perusahaan"
+        }
+      },
+      "email": {
+        "edit": {
+          "label": "Email"
+        },
+        "list": {
+          "label": "Email"
+        }
+      },
+      "phone": {
+        "edit": {
+          "label": "Telepon"
+        },
+        "list": {
+          "label": "Telepon"
+        }
+      },
+      "needs": {
+        "edit": {
+          "label": "Kebutuhan"
+        },
+        "list": {
+          "label": "Kebutuhan"
+        }
+      },
+      "message": {
+        "edit": {
+          "label": "Pesan"
+        },
+        "list": {
+          "label": "Pesan"
+        }
+      },
+      "submittedLocale": {
+        "edit": {
+          "label": "Bahasa"
+        },
+        "list": {
+          "label": "Bahasa"
+        }
+      },
+      "progress": {
+        "edit": {
+          "label": "Status"
+        },
+        "list": {
+          "label": "Status"
+        }
+      },
+      "note": {
+        "edit": {
+          "label": "Catatan tim"
+        },
+        "list": {
+          "label": "Catatan tim"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "company": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "phone": {
+      "type": "string"
+    },
+    "needs": {
+      "type": "string"
+    },
+    "message": {
+      "type": "text",
+      "required": true
+    },
+    "submittedLocale": {
+      "type": "enumeration",
+      "enum": [
+        "id",
+        "en"
+      ]
+    },
+    "progress": {
+      "type": "enumeration",
+      "enum": [
+        "baru",
+        "diproses",
+        "selesai"
+      ],
+      "default": "baru"
+    },
+    "note": {
+      "type": "text"
+    }
+  }
+}

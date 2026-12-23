@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "redirects",
+  "info": {
+    "singularName": "redirect",
+    "pluralName": "redirects",
+    "displayName": "Pengalihan Alamat",
+    "description": "Alamat Inggris ikut dialihkan otomatis."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "config": {
+    "metadatas": {
+      "from": {
+        "edit": {
+          "label": "Alamat lama",
+          "description": "Tanpa nama domain, misalnya /artikel/judul-lama"
+        },
+        "list": {
+          "label": "Alamat lama"
+        }
+      },
+      "to": {
+        "edit": {
+          "label": "Alamat baru",
+          "description": "Misalnya /artikel/judul-baru"
+        },
+        "list": {
+          "label": "Alamat baru"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "from": {
+      "type": "string",
+      "unique": true,
+      "regex": "^/[^\\s?#]*$",
+      "required": true
+    },
+    "to": {
+      "type": "string",
+      "regex": "^/(?!/)\\S*$",
+      "required": true
+    }
+  }
+}

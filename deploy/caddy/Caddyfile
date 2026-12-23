@@ -1,0 +1,21 @@
+{
+	email {$ACME_EMAIL}
+}
+
+{$WEB_DOMAINS} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	# Permintaan ditahan sebentar saat web diganti versi baru, supaya pengunjung tidak melihat error.
+	reverse_proxy web:3000 {
+		lb_try_duration 20s
+	}
+}
+
+{$CMS_DOMAIN} {
+	encode zstd gzip
+	header X-Robots-Tag "noindex"
+	request_body {
+		max_size 50MB
+	}
+	reverse_proxy cms:1337
+}

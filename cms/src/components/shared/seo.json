@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_shared_seos",
+  "info": {
+    "displayName": "Google",
+    "icon": "search"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul di Google",
+          "description": "Paling baik di bawah 60 karakter, dengan kata kunci di depan."
+        },
+        "list": {
+          "label": "Judul di Google"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Deskripsi di Google",
+          "description": "120 sampai 155 karakter."
+        },
+        "list": {
+          "label": "Deskripsi di Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 80,
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "maxLength": 200,
+      "required": true
+    }
+  }
+}

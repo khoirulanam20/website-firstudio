@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_shared_faqs",
+  "info": {
+    "displayName": "Tanya jawab",
+    "icon": "question"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "q": {
+        "edit": {
+          "label": "Pertanyaan"
+        },
+        "list": {
+          "label": "Pertanyaan"
+        }
+      },
+      "a": {
+        "edit": {
+          "label": "Jawaban"
+        },
+        "list": {
+          "label": "Jawaban"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "q": {
+      "type": "string",
+      "required": true
+    },
+    "a": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

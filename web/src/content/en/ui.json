@@ -1,0 +1,311 @@
+{
+  "seo": {
+    "home": {
+      "title": "Software House in Semarang: Web, Apps & AI | Firstudio",
+      "text": "Software house in Semarang, Indonesia for websites, web-based systems, mobile apps, and AI integration. See our work. The first consultation is free."
+    },
+    "solutions": {
+      "title": "Website, System, Mobile App & AI Development",
+      "text": "AI integration, web-based systems, mobile apps, and websites from one team in Semarang. Order them separately or connect them into one system."
+    },
+    "cases": {
+      "title": "Portfolio: Websites, Web Systems & AI",
+      "text": "See {count} websites, information systems, and AI projects Firstudio has built for universities, village governments, healthcare, and businesses."
+    },
+    "about": {
+      "title": "About Us, a Software House in Semarang",
+      "text": "Firstudio is a software house in Semarang, operating under CV Protika Komputindo. We build websites, web systems, apps, and our own AI products."
+    },
+    "blog": {
+      "title": "Blog on AI, Web Systems & Business Websites",
+      "text": "Articles on AI, web-based systems, and business websites from the Firstudio team: costs, risks, technology trends, and how to choose the right solution."
+    },
+    "contact": {
+      "title": "Contact & Free Consultation",
+      "text": "Free consultation on websites, web systems, apps, or AI. Contact Firstudio in Tembalang, Semarang by form, WhatsApp, or +62 851-1749-4221."
+    }
+  },
+  "nav": {
+    "solutions": "Solutions",
+    "caseStudies": "Case Studies",
+    "products": "Products",
+    "about": "About",
+    "blog": "Blog",
+    "contact": "Contact",
+    "home": "Home",
+    "ourAiProducts": "Our AI Products",
+    "seeAllSolutions": "See All Solutions",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "main": "Main menu",
+    "language": "Language",
+    "skip": "Skip to content",
+    "breadcrumb": "Breadcrumb"
+  },
+  "cta": {
+    "consult": "Free Consultation",
+    "title": "Ready to build your business system?\nLet's talk.",
+    "seeSolutions": "See Our Solutions",
+    "allCases": "See All Case Studies",
+    "allArticles": "Read All Articles",
+    "readArticle": "Read article",
+    "visit": "Visit {name}",
+    "explore": "Explore {name}",
+    "newTab": "(opens in a new tab)"
+  },
+  "home": {
+    "title": "Software house in Semarang for websites, systems, apps, and AI",
+    "text": "Firstudio builds websites, business systems, and apps, then connects them to AI. Our engineers check every release before it reaches your users.",
+    "solutions": "Digital solutions for\nyour business",
+    "cases": "Some of the projects we have built",
+    "clients": "Trusted by",
+    "blog": "Insights from the Firstudio team"
+  },
+  "products": {
+    "title": "AI products we built ourselves",
+    "text": "Alongside client projects, we build and run two AI products."
+  },
+  "solutions": {
+    "title": "All solutions for\nyour business systems",
+    "text": "Four services that work on their own or connect into one system."
+  },
+  "solution": {
+    "includes": "What this\nservice includes",
+    "includesText": "The final scope is written in the proposal, based on what you need.",
+    "processLink": "See the six steps we follow",
+    "problems": "Problems we solve",
+    "build": "What we\nbuild",
+    "buildText": "Every solution connects to the systems and data you already use.",
+    "related": "Related case studies",
+    "processTitle": "Six steps from your needs\nto a live system",
+    "processText": "Each step produces a document or a system version you can check before moving on to the next one.",
+    "faq": "Frequently asked\nquestions",
+    "process": [
+      {
+        "title": "Discovery Call",
+        "text": "We listen to your business goals and the problems you want to solve."
+      },
+      {
+        "title": "Operations Audit",
+        "text": "We map the workflows and systems already running in your company."
+      },
+      {
+        "title": "Opportunity Mapping",
+        "text": "We mark the processes that AI can help most, and the ones that don't need it."
+      },
+      {
+        "title": "Proposal & Roadmap",
+        "text": "You receive a proposed solution, the scope of work, and the order we will build it in."
+      },
+      {
+        "title": "Development",
+        "text": "Our engineers build in stages, with regular demos so you can give feedback."
+      },
+      {
+        "title": "Handover & Testing",
+        "text": "We test the system with your team, then hand it over with training included."
+      }
+    ]
+  },
+  "cases": {
+    "title": "See what we have\nbuilt for our clients",
+    "text": "{count} websites, web systems, mobile apps, and AI projects we have completed for universities, government, and businesses, including our own products.",
+    "all": "All",
+    "showing": "Showing {shown} of {total} projects",
+    "more": "Load More",
+    "filter": "Filter projects",
+    "client": "Client",
+    "industry": "Industry",
+    "service": "Service",
+    "published": "Published",
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "result": "Result",
+    "features": "Key features",
+    "tech": "Technology used",
+    "other": "Other case studies",
+    "metaTitle": "{name}: {category} Case Study",
+    "about": "About the project",
+    "categories": {
+      "ai": "AI Integration",
+      "system": "Web System",
+      "mobile": "Mobile Apps",
+      "website": "Website"
+    }
+  },
+  "about": {
+    "title": "A software house from Semarang,\nwith AI as the difference",
+    "text": "Firstudio works with small businesses and corporations on websites, web-based systems, mobile apps, and AI integration for company systems.",
+    "storyTitle": "We build systems for everyday use, including our own products.",
+    "story": [
+      "Firstudio is a software house that helps small businesses and corporations with IT consulting, websites, web-based systems, mobile apps, and AI integration. We operate under CV Protika Komputindo.",
+      "Alongside client projects, we build and run two AI products of our own: DaycareAI and Rekamin."
+    ],
+    "photo": "/images/karya.png",
+    "storyImage": "Screens from several systems built by Firstudio",
+    "howTitle": "We write code faster with AI.\nOur engineers decide what gets released.",
+    "how": [
+      {
+        "title": "Connected to your systems",
+        "text": "Websites, web systems, and mobile apps share the same data, so each division only enters it once."
+      },
+      {
+        "title": "AI where it belongs",
+        "text": "AI speeds up development on our side, and we add it to your product only when it is truly needed."
+      },
+      {
+        "title": "Checked by engineers",
+        "text": "Our engineers review every integration flow and line of code before it is released to your users."
+      }
+    ],
+    "valuesTitle": "The five values behind FIRST",
+    "values": [
+      {
+        "title": "Future",
+        "text": "Focused on the future and continuous innovation."
+      },
+      {
+        "title": "Innovative",
+        "text": "Creative ideas that solve problems."
+      },
+      {
+        "title": "Research",
+        "text": "Based on data, research, and in-depth analysis."
+      },
+      {
+        "title": "Solution",
+        "text": "Practical solutions that match what clients need."
+      },
+      {
+        "title": "Technology",
+        "text": "The right technology for digital transformation."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Notes from the Firstudio team",
+    "text": "Writing about AI, web systems, and mobile apps, from projects we worked on ourselves.",
+    "all": "All",
+    "filter": "Filter articles",
+    "minutes": "{n} min read",
+    "updated": "Updated",
+    "toc": "Contents",
+    "related": "Related articles",
+    "authorRole": "Writer at Firstudio",
+    "askTitle": "Want to apply this in your business?",
+    "askText": "Tell us which system or process you want to improve. The first consultation is free.",
+    "pagination": "Article pages",
+    "page": "Page {n}",
+    "next": "Next page",
+    "onlyIndonesian": "This article is only available in Indonesian.",
+    "categories": {
+      "ai": "Artificial Intelligence (AI)",
+      "tren-teknologi": "Technology Trends",
+      "website": "Website"
+    }
+  },
+  "contact": {
+    "title": "Tell us about the systems you have",
+    "text": "Fill in the form or contact us directly. The first consultation is free.",
+    "formTitle": "Send Message",
+    "formText": "Tell us what systems you use now and what you want to improve. We reply during working hours.",
+    "name": "Full Name",
+    "namePh": "Your name",
+    "company": "Company",
+    "companyPh": "Company name",
+    "email": "Work Email",
+    "emailPh": "name@company.com",
+    "phone": "Phone Number",
+    "phonePh": "08xx xxxx xxxx",
+    "needs": "What you need",
+    "message": "Message",
+    "messagePh": "Tell us what you need",
+    "optional": "(optional)",
+    "needOptions": {
+      "ai": "AI Integration",
+      "system": "Web System",
+      "mobile": "Mobile Apps",
+      "website": "Website",
+      "unsure": "Not sure yet"
+    },
+    "send": "Send Message",
+    "sending": "Sending…",
+    "retry": "Try Again",
+    "whatsapp": "Chat on WhatsApp",
+    "errName": "Enter your name.",
+    "errEmail": "The email is incomplete. Example: name@company.com",
+    "errMessage": "Tell us what you need in at least one sentence.",
+    "errTitle": "{n} fields need fixing",
+    "errTitleOne": "1 field needs fixing",
+    "errText": "Check {fields}, then send again.",
+    "and": "and",
+    "failTitle": "Your message was not sent",
+    "failText": "Something went wrong while sending. What you filled in is still on this page. Try again, or contact us on WhatsApp.",
+    "okTitle": "Message sent",
+    "okText": "We reply during working hours, Monday to Friday.",
+    "closeToast": "Close notification",
+    "info": "Contact Information",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Working Hours",
+    "addressLabel": "Address",
+    "mapNote": "The map uses Google Maps, which may store cookies on your device.",
+    "showMap": "Show Map",
+    "mapTitle": "Map of the Firstudio office"
+  },
+  "site": {
+    "hours": "Monday to Friday, 09:00 to 18:00 WIB (UTC+7)\nClosed Saturday and Sunday",
+    "address": "Jl. Taman Lembayung No. 37, Sendangguwo, Tembalang, Semarang, Central Java 50273, Indonesia"
+  },
+  "footer": {
+    "stay": "Stay Connected",
+    "stayText": "Get news about new products and offers from Firstudio by email.",
+    "emailPh": "Enter your email",
+    "subscribe": "Subscribe",
+    "ok": "Thank you. Your email is now subscribed.",
+    "errEmail": "The email is incomplete. Example: name@company.com",
+    "errFail": "We could not subscribe you. Please try again shortly.",
+    "quick": "Quick Links",
+    "phone": "Phone: {v}",
+    "email": "Email: {v}",
+    "rights": "© {year} Firstudio. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Settings"
+  },
+  "cookie": {
+    "title": "Cookie settings",
+    "text": "Choose which cookies we may use. You can change this at any time from the link at the bottom of the site.",
+    "always": "Always on",
+    "required": [
+      "Required",
+      "Needed for the site to work, for example to remember your language and these cookie settings."
+    ],
+    "statistics": [
+      "Statistics",
+      "Helps us see which pages are read, without showing who you are."
+    ],
+    "marketing": [
+      "Marketing",
+      "Meta Pixel, to measure our ads on Facebook and Instagram."
+    ],
+    "external": [
+      "Third-party content",
+      "Google Maps on the Contact page."
+    ],
+    "save": "Save Choices",
+    "acceptAll": "Accept All",
+    "rejectAll": "Reject All",
+    "close": "Close"
+  },
+  "notFound": {
+    "title": "We can't find this page",
+    "text": "The address may be mistyped, or the page may have moved when we updated our site.",
+    "home": "Back to Home",
+    "contact": "Contact Us",
+    "maybe": "You may be looking for",
+    "solutions": "AI, web systems, mobile apps, and websites.",
+    "cases": "Projects we have completed for clients.",
+    "blog": "Articles about AI, systems, and business websites."
+  }
+}

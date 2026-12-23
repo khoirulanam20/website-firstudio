@@ -1,0 +1,128 @@
+{
+  "kind": "singleType",
+  "collectionName": "blog_pages",
+  "info": {
+    "singularName": "blog-page",
+    "pluralName": "blog-pages",
+    "displayName": "Halaman Blog"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul halaman",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul halaman"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "authorRole": {
+        "edit": {
+          "label": "Keterangan penulis"
+        },
+        "list": {
+          "label": "Keterangan penulis"
+        }
+      },
+      "askTitle": {
+        "edit": {
+          "label": "Judul ajakan di artikel"
+        },
+        "list": {
+          "label": "Judul ajakan di artikel"
+        }
+      },
+      "askText": {
+        "edit": {
+          "label": "Teks ajakan di artikel"
+        },
+        "list": {
+          "label": "Teks ajakan di artikel"
+        }
+      },
+      "seo": {
+        "edit": {
+          "label": "Google"
+        },
+        "list": {
+          "label": "Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "authorRole": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "askTitle": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "askText": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

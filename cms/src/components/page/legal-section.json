@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_page_legal_sections",
+  "info": {
+    "displayName": "Bagian",
+    "icon": "file"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul"
+        },
+        "list": {
+          "label": "Judul"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Paragraf",
+          "description": "Boleh kosong kalau bagian ini hanya berisi daftar."
+        },
+        "list": {
+          "label": "Paragraf"
+        }
+      },
+      "points": {
+        "edit": {
+          "label": "Daftar"
+        },
+        "list": {
+          "label": "Daftar"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text"
+    },
+    "points": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true
+    }
+  }
+}

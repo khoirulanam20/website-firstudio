@@ -1,0 +1,77 @@
+{
+  "kind": "collectionType",
+  "collectionName": "clients",
+  "info": {
+    "singularName": "client",
+    "pluralName": "clients",
+    "displayName": "Klien"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "config": {
+    "metadatas": {
+      "name": {
+        "edit": {
+          "label": "Nama klien"
+        },
+        "list": {
+          "label": "Nama klien"
+        }
+      },
+      "logo": {
+        "edit": {
+          "label": "Logo",
+          "description": "Latar transparan."
+        },
+        "list": {
+          "label": "Logo"
+        }
+      },
+      "width": {
+        "edit": {
+          "label": "Lebar tampil (piksel)",
+          "description": "Biasanya 48 sampai 94."
+        },
+        "list": {
+          "label": "Lebar tampil (piksel)"
+        }
+      },
+      "order": {
+        "edit": {
+          "label": "Urutan",
+          "description": "Angka kecil tampil lebih dulu."
+        },
+        "list": {
+          "label": "Urutan"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "width": {
+      "type": "integer",
+      "default": 80,
+      "min": 24,
+      "max": 160,
+      "required": true
+    },
+    "order": {
+      "type": "integer",
+      "default": 0
+    }
+  }
+}

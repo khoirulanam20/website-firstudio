@@ -1,0 +1,110 @@
+{
+  "kind": "singleType",
+  "collectionName": "privacy_pages",
+  "info": {
+    "singularName": "privacy-page",
+    "pluralName": "privacy-pages",
+    "displayName": "Kebijakan Privasi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul"
+        },
+        "list": {
+          "label": "Judul"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "updated": {
+        "edit": {
+          "label": "Keterangan tanggal"
+        },
+        "list": {
+          "label": "Keterangan tanggal"
+        }
+      },
+      "intro": {
+        "edit": {
+          "label": "Pembuka"
+        },
+        "list": {
+          "label": "Pembuka"
+        }
+      },
+      "sections": {
+        "edit": {
+          "label": "Bagian"
+        },
+        "list": {
+          "label": "Bagian"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "updated": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "intro": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "sections": {
+      "type": "component",
+      "component": "page.legal-section",
+      "repeatable": true,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

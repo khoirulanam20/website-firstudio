@@ -1,0 +1,311 @@
+{
+  "seo": {
+    "home": {
+      "title": "Software House Semarang: Website, Aplikasi & AI | Firstudio",
+      "text": "Software house di Semarang untuk pembuatan website, sistem berbasis web, aplikasi mobile, dan integrasi AI. Lihat portofolio kami, konsultasi awal gratis."
+    },
+    "solutions": {
+      "title": "Jasa Pembuatan Website, Sistem, Aplikasi & AI",
+      "text": "Jasa integrasi AI, sistem berbasis web, aplikasi mobile, dan pembuatan website dari satu tim di Semarang. Bisa terpisah atau disambungkan jadi satu sistem."
+    },
+    "cases": {
+      "title": "Portofolio Website, Sistem Web & Aplikasi",
+      "text": "Lihat {count} proyek website, sistem informasi, dan AI yang dikerjakan Firstudio untuk kampus, pemerintah desa, layanan kesehatan, dan pelaku usaha."
+    },
+    "about": {
+      "title": "Tentang Kami, Software House di Semarang",
+      "text": "Firstudio adalah software house di Semarang di bawah CV Protika Komputindo. Kami membuat website, sistem web, aplikasi, dan produk AI sendiri."
+    },
+    "blog": {
+      "title": "Blog AI, Sistem Web & Website Bisnis",
+      "text": "Artikel tentang AI, sistem berbasis web, dan website bisnis dari tim Firstudio: biaya, risiko, tren teknologi, dan cara memilih solusi yang tepat."
+    },
+    "contact": {
+      "title": "Kontak & Konsultasi Gratis",
+      "text": "Konsultasi gratis soal website, sistem web, aplikasi, atau AI. Hubungi Firstudio di Tembalang, Semarang lewat formulir, WhatsApp, atau 085117494221."
+    }
+  },
+  "nav": {
+    "solutions": "Solusi",
+    "caseStudies": "Studi Kasus",
+    "products": "Produk",
+    "about": "Tentang",
+    "blog": "Blog",
+    "contact": "Kontak",
+    "home": "Beranda",
+    "ourAiProducts": "Produk AI Kami",
+    "seeAllSolutions": "Lihat Semua Solusi",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "main": "Menu utama",
+    "language": "Bahasa",
+    "skip": "Langsung ke isi",
+    "breadcrumb": "Jejak halaman"
+  },
+  "cta": {
+    "consult": "Konsultasi Gratis",
+    "title": "Siap membangun sistem bisnis Anda?\nMari bicara.",
+    "seeSolutions": "Lihat Solusi Kami",
+    "allCases": "Lihat Semua Studi Kasus",
+    "allArticles": "Baca Semua Artikel",
+    "readArticle": "Baca artikel",
+    "visit": "Kunjungi {name}",
+    "explore": "Pelajari {name}",
+    "newTab": "(membuka tab baru)"
+  },
+  "home": {
+    "title": "Software house Semarang untuk website, sistem, aplikasi, dan AI",
+    "text": "Firstudio membangun website, sistem bisnis, dan aplikasi, lalu menyambungkannya ke AI. Engineer kami memeriksa setiap rilis sebelum sampai ke pengguna.",
+    "solutions": "Solusi digital untuk\nbisnis Anda",
+    "cases": "Beberapa proyek yang sudah kami kerjakan",
+    "clients": "Dipercaya oleh",
+    "blog": "Wawasan dari tim Firstudio"
+  },
+  "products": {
+    "title": "Produk AI buatan kami sendiri",
+    "text": "Selain mengerjakan proyek klien, kami membangun dan menjalankan dua produk AI."
+  },
+  "solutions": {
+    "title": "Semua solusi untuk\nsistem bisnis Anda",
+    "text": "Empat layanan yang bisa dikerjakan sendiri-sendiri atau disambungkan jadi satu sistem."
+  },
+  "solution": {
+    "includes": "Yang termasuk di\nlayanan ini",
+    "includesText": "Lingkup akhirnya ditulis di proposal, sesuai kebutuhan Anda.",
+    "processLink": "Lihat enam langkah pengerjaannya",
+    "problems": "Masalah yang kami selesaikan",
+    "build": "Yang kami\nbangun",
+    "buildText": "Setiap solusi disambungkan ke sistem dan data yang sudah Anda pakai.",
+    "related": "Studi kasus terkait",
+    "processTitle": "Enam langkah dari kebutuhan\nsampai sistem live",
+    "processText": "Setiap langkah menghasilkan dokumen atau versi sistem yang bisa Anda periksa sebelum lanjut ke langkah berikutnya.",
+    "faq": "Pertanyaan yang\nsering ditanyakan",
+    "process": [
+      {
+        "title": "Discovery Call",
+        "text": "Kami mendengarkan tujuan bisnis dan masalah yang ingin Anda selesaikan."
+      },
+      {
+        "title": "Audit Operasional",
+        "text": "Kami memetakan alur kerja dan sistem yang sudah berjalan di perusahaan Anda."
+      },
+      {
+        "title": "Opportunity Mapping",
+        "text": "Kami menandai proses yang paling layak dibantu AI, dan proses yang tidak perlu."
+      },
+      {
+        "title": "Proposal & Roadmap",
+        "text": "Anda menerima usulan solusi, lingkup kerja, dan urutan pengerjaannya."
+      },
+      {
+        "title": "Development",
+        "text": "Engineer kami membangun bertahap, dengan demo berkala untuk masukan Anda."
+      },
+      {
+        "title": "Handover & Testing",
+        "text": "Kami menguji sistem bersama tim Anda, lalu menyerahkannya lengkap dengan pelatihan."
+      }
+    ]
+  },
+  "cases": {
+    "title": "Lihat apa yang sudah\nkami bangun untuk klien",
+    "text": "{count} proyek website, sistem web, aplikasi mobile, dan AI yang sudah kami kerjakan untuk kampus, pemerintah, dan pelaku usaha, termasuk produk kami sendiri.",
+    "all": "Semua",
+    "showing": "Menampilkan {shown} dari {total} proyek",
+    "more": "Muat Lebih Banyak",
+    "filter": "Saring proyek",
+    "client": "Klien",
+    "industry": "Industri",
+    "service": "Layanan",
+    "published": "Dipublikasikan",
+    "challenge": "Tantangan",
+    "solution": "Solusi",
+    "result": "Hasil",
+    "features": "Fitur utama",
+    "tech": "Teknologi yang dipakai",
+    "other": "Studi kasus lain",
+    "metaTitle": "{name}: Studi Kasus {category}",
+    "about": "Tentang proyek",
+    "categories": {
+      "ai": "AI Integration",
+      "system": "Sistem Web",
+      "mobile": "Mobile Apps",
+      "website": "Website"
+    }
+  },
+  "about": {
+    "title": "Software house dari Semarang,\ndengan AI sebagai pembeda",
+    "text": "Firstudio mendampingi UKM dan korporasi lewat pembuatan website, sistem berbasis web, aplikasi mobile, dan integrasi AI ke sistem perusahaan.",
+    "storyTitle": "Kami membangun sistem untuk dipakai setiap hari, termasuk produk kami sendiri.",
+    "story": [
+      "Firstudio adalah software house yang membantu UKM dan korporasi lewat konsultasi IT, pembuatan website, sistem berbasis web, aplikasi mobile, dan integrasi AI. Kami beroperasi di bawah CV Protika Komputindo.",
+      "Selain proyek klien, kami membangun dan menjalankan dua produk AI sendiri: DaycareAI dan Rekamin."
+    ],
+    "photo": "/images/karya.png",
+    "storyImage": "Tampilan beberapa sistem yang dibangun Firstudio",
+    "howTitle": "Kami menulis kode lebih cepat dengan AI.\nEngineer kami yang memutuskan apa yang dirilis.",
+    "how": [
+      {
+        "title": "Tersambung ke sistem Anda",
+        "text": "Website, sistem web, dan aplikasi mobile memakai data yang sama, jadi tiap divisi cukup input sekali."
+      },
+      {
+        "title": "AI di tempat yang tepat",
+        "text": "AI mempercepat pengembangan di sisi kami, dan kami pasang di produk Anda hanya saat memang dibutuhkan."
+      },
+      {
+        "title": "Diperiksa oleh engineer",
+        "text": "Engineer kami meninjau setiap alur integrasi dan baris kode sebelum rilis sampai ke pengguna Anda."
+      }
+    ],
+    "valuesTitle": "Lima nilai di balik nama FIRST",
+    "values": [
+      {
+        "title": "Future",
+        "text": "Berorientasi pada masa depan dan inovasi berkelanjutan."
+      },
+      {
+        "title": "Innovative",
+        "text": "Menghadirkan ide kreatif yang solutif."
+      },
+      {
+        "title": "Research",
+        "text": "Berbasis data, riset, dan analisis yang mendalam."
+      },
+      {
+        "title": "Solution",
+        "text": "Memberikan solusi nyata sesuai kebutuhan klien."
+      },
+      {
+        "title": "Technology",
+        "text": "Mengoptimalkan teknologi tepat guna untuk transformasi digital."
+      }
+    ]
+  },
+  "blog": {
+    "title": "Catatan dari tim Firstudio",
+    "text": "Tulisan tentang AI, sistem web, dan aplikasi mobile, dari proyek yang kami kerjakan sendiri.",
+    "all": "Semua",
+    "filter": "Saring artikel",
+    "minutes": "{n} menit baca",
+    "updated": "Diperbarui",
+    "toc": "Daftar isi",
+    "related": "Artikel terkait",
+    "authorRole": "Penulis di Firstudio",
+    "askTitle": "Ingin menerapkannya di bisnis Anda?",
+    "askText": "Ceritakan sistem atau proses yang ingin diperbaiki. Konsultasi awal gratis.",
+    "pagination": "Halaman artikel",
+    "page": "Halaman {n}",
+    "next": "Halaman berikutnya",
+    "onlyIndonesian": "",
+    "categories": {
+      "ai": "Artificial Intelligence (AI)",
+      "tren-teknologi": "Tren Teknologi",
+      "website": "Website"
+    }
+  },
+  "contact": {
+    "title": "Ceritakan sistem yang Anda punya",
+    "text": "Isi formulir atau hubungi kami langsung. Konsultasi awal gratis.",
+    "formTitle": "Kirim Pesan",
+    "formText": "Ceritakan sistem yang Anda pakai sekarang dan apa yang ingin diperbaiki. Kami membalas di jam operasional.",
+    "name": "Nama Lengkap",
+    "namePh": "Nama Anda",
+    "company": "Perusahaan",
+    "companyPh": "Nama perusahaan",
+    "email": "Email Kerja",
+    "emailPh": "nama@perusahaan.com",
+    "phone": "Nomor Telepon",
+    "phonePh": "08xx xxxx xxxx",
+    "needs": "Yang Anda butuhkan",
+    "message": "Pesan",
+    "messagePh": "Ceritakan kebutuhan Anda",
+    "optional": "(opsional)",
+    "needOptions": {
+      "ai": "AI Integration",
+      "system": "Sistem Web",
+      "mobile": "Mobile Apps",
+      "website": "Website",
+      "unsure": "Belum yakin"
+    },
+    "send": "Kirim Pesan",
+    "sending": "Mengirim…",
+    "retry": "Coba Lagi",
+    "whatsapp": "Chat via WhatsApp",
+    "errName": "Tulis nama Anda.",
+    "errEmail": "Email belum lengkap. Contoh: nama@perusahaan.com",
+    "errMessage": "Tulis kebutuhan Anda, minimal satu kalimat.",
+    "errTitle": "Ada {n} isian yang perlu diperbaiki",
+    "errTitleOne": "Ada 1 isian yang perlu diperbaiki",
+    "errText": "Periksa {fields}, lalu kirim lagi.",
+    "and": "dan",
+    "failTitle": "Pesan belum terkirim",
+    "failText": "Ada gangguan saat mengirim. Isian Anda masih ada di halaman ini. Coba lagi, atau hubungi kami lewat WhatsApp.",
+    "okTitle": "Pesan terkirim",
+    "okText": "Kami membalas di jam operasional, Senin sampai Jumat.",
+    "closeToast": "Tutup pemberitahuan",
+    "info": "Informasi Kontak",
+    "phoneLabel": "Telepon",
+    "emailLabel": "Email",
+    "hoursLabel": "Jam Operasional",
+    "addressLabel": "Alamat",
+    "mapNote": "Peta memakai Google Maps, yang dapat menyimpan cookie di perangkat Anda.",
+    "showMap": "Tampilkan Peta",
+    "mapTitle": "Peta lokasi kantor Firstudio"
+  },
+  "site": {
+    "hours": "Senin sampai Jumat, 09.00 sampai 18.00 WIB\nSabtu dan Minggu tutup",
+    "address": "Jl. Taman Lembayung No. 37, Sendangguwo, Kec. Tembalang, Kota Semarang, Jawa Tengah (50273)"
+  },
+  "footer": {
+    "stay": "Tetap Terhubung",
+    "stayText": "Dapatkan kabar produk baru dan penawaran dari Firstudio lewat email.",
+    "emailPh": "Masukkan email Anda",
+    "subscribe": "Langganan",
+    "ok": "Terima kasih. Email Anda sudah terdaftar.",
+    "errEmail": "Email belum lengkap. Contoh: nama@perusahaan.com",
+    "errFail": "Belum berhasil mendaftar. Coba lagi sebentar lagi.",
+    "quick": "Tautan Cepat",
+    "phone": "Telepon: {v}",
+    "email": "Email: {v}",
+    "rights": "© {year} Firstudio. Hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat Layanan",
+    "cookies": "Pengaturan Cookie"
+  },
+  "cookie": {
+    "title": "Pengaturan cookie",
+    "text": "Pilih cookie yang boleh kami pakai. Anda bisa mengubahnya kapan saja dari tautan di bagian bawah situs.",
+    "always": "Selalu aktif",
+    "required": [
+      "Wajib",
+      "Diperlukan agar situs berjalan, misalnya untuk menyimpan pilihan bahasa dan pengaturan cookie ini."
+    ],
+    "statistics": [
+      "Statistik",
+      "Membantu kami mengetahui halaman mana yang dibaca, tanpa menampilkan identitas Anda."
+    ],
+    "marketing": [
+      "Pemasaran",
+      "Meta Pixel, untuk mengukur hasil iklan kami di Facebook dan Instagram."
+    ],
+    "external": [
+      "Konten pihak ketiga",
+      "Google Maps di halaman Kontak."
+    ],
+    "save": "Simpan Pilihan",
+    "acceptAll": "Terima Semua",
+    "rejectAll": "Tolak Semua",
+    "close": "Tutup"
+  },
+  "notFound": {
+    "title": "Halaman ini tidak ditemukan",
+    "text": "Alamatnya mungkin salah ketik, atau halamannya sudah dipindahkan sejak situs kami diperbarui.",
+    "home": "Kembali ke Beranda",
+    "contact": "Hubungi Kami",
+    "maybe": "Mungkin Anda mencari",
+    "solutions": "AI, sistem web, aplikasi mobile, dan website.",
+    "cases": "Proyek yang sudah kami kerjakan untuk klien.",
+    "blog": "Artikel tentang AI, sistem, dan website bisnis."
+  }
+}

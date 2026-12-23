@@ -1,0 +1,289 @@
+[
+  {
+    "slug": "portal-informasi-satgas-ppk-universitas-dian-nuswantoro",
+    "cover": "/images/projects/1793940829.webp",
+    "category": "website",
+    "title": "Portal Informasi Satgas PPK Universitas Dian Nuswantoro",
+    "summary": "Portal informasi dan pelaporan untuk satgas kampus.",
+    "description": "Portal informasi dan layanan resmi Satuan Tugas Pencegahan dan Penanganan Kekerasan (Satgas PPK) Universitas Dian Nuswantoro. Isinya materi edukasi, publikasi kegiatan satgas, dan fitur pelaporan bagi sivitas akademika.",
+    "metaText": "Portal resmi Satgas PPK Universitas Dian Nuswantoro: materi edukasi, publikasi kegiatan, dan fitur pelaporan bagi sivitas akademika."
+  },
+  {
+    "slug": "aplikasi-pos-manajemen-inventaris-bengkel",
+    "cover": "/images/projects/1793940588.webp",
+    "category": "system",
+    "title": "Aplikasi POS & Manajemen Inventaris Bengkel",
+    "summary": "Kasir, stok, dan laporan penjualan dalam satu sistem.",
+    "description": "Sistem kasir dan inventaris berbasis web untuk operasional harian bengkel: penjualan, stok suku cadang, dan ringkasan bisnis secara real-time.",
+    "client": "Aneka Jaya Motor",
+    "industry": "Otomotif, bengkel",
+    "year": "2026",
+    "challenge": "Aneka Jaya Motor menjual jasa servis dan suku cadang sekaligus. Penjualan, stok, dan mutasi barang harus terpantau setiap hari, jadi mereka membutuhkan satu tempat untuk mencatat semuanya.",
+    "solution": "Kami membangun sistem kasir dan inventaris berbasis web. Dashboard menampilkan penjualan hari ini, jumlah transaksi, barang terjual, dan stok yang menipis. Pengajuan yang perlu izin masuk ke daftar persetujuan.",
+    "result": "Pemilik memantau penjualan dan stok dari satu dashboard. Riwayat transaksi, kartu stok, dan stock opname tersimpan di sistem yang sama.",
+    "featuresText": "Yang dipakai kasir, bagian gudang, dan pemilik setiap hari.",
+    "features": [
+      {
+        "title": "Kasir (POS)",
+        "text": "Mencatat penjualan jasa dan suku cadang dalam satu transaksi."
+      },
+      {
+        "title": "Stok suku cadang",
+        "text": "Stok berkurang otomatis saat transaksi, dengan peringatan saat hampir habis."
+      },
+      {
+        "title": "Laporan penjualan",
+        "text": "Rekap harian, mingguan, dan bulanan tanpa menyalin dari nota."
+      },
+      {
+        "title": "Ringkasan bisnis",
+        "text": "Satu halaman untuk melihat penjualan dan stok saat ini."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/pos-dashboard.png",
+        "alt": "Dashboard POS berisi ringkasan penjualan, tren tujuh hari, dan daftar persetujuan"
+      },
+      {
+        "src": "/images/projects/pos-inventaris.png",
+        "alt": "Menu inventaris berisi manajemen barang, kartu stok, dan stock opname"
+      }
+    ],
+    "tech": [
+      "Laravel",
+      "MySQL",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "slug": "chatbot-cs-247",
+    "cover": "/images/projects/1790736363.webp",
+    "category": "ai",
+    "title": "Chatbot CS 24/7",
+    "summary": "Asisten AI yang menjawab pelanggan di WhatsApp dan website.",
+    "description": "Asisten AI di WhatsApp dan website yang menjawab pertanyaan calon klien kapan saja.",
+    "metaText": "Asisten AI di WhatsApp dan website yang menjawab pertanyaan calon klien kapan saja. Proyek integrasi AI yang dikerjakan Firstudio di Semarang."
+  },
+  {
+    "slug": "rekamin",
+    "cover": "/images/projects/rekamin.webp",
+    "category": "mobile",
+    "title": "Rekamin",
+    "summary": "Aplikasi Android yang mengubah suara jadi catatan rapi.",
+    "description": "Aplikasi catatan suara buatan Firstudio. Pengguna cukup bicara, lalu Rekamin menulis judul, isi catatan, ringkasan, dan daftar tindak lanjutnya.",
+    "client": "Produk Firstudio",
+    "industry": "Produktivitas",
+    "challenge": "Mengetik catatan memakan waktu dan memutus pikiran. Hasil rapat panjang sulit diingat, tugasnya sering terlewat, dan catatannya tersebar di banyak tempat.",
+    "solution": "Kami membuat aplikasi Android yang merekam suara, lalu memakai AI untuk menuliskannya jadi catatan. Rekaman tetap berjalan saat layar terkunci, dan catatan yang sama bisa dibuka dari web.",
+    "result": "Rekamin sudah tersedia di Google Play. Setiap rekaman menjadi catatan dengan ringkasan dan daftar tindak lanjut yang bisa dicentang.",
+    "featuresText": "Dari rekam suara sampai catatan yang siap dibaca lagi.",
+    "features": [
+      {
+        "title": "Catatan dari suara",
+        "text": "Judul dan isi catatan ditulis otomatis dari rekaman."
+      },
+      {
+        "title": "Ringkasan dan tindak lanjut",
+        "text": "Setiap catatan punya ringkasan dan daftar tugas yang bisa dicentang atau ditambah sendiri."
+      },
+      {
+        "title": "Kategori otomatis",
+        "text": "Catatan masuk ke kategori yang cocok, dan tetap bisa diubah pengguna."
+      },
+      {
+        "title": "Jalan tanpa internet",
+        "text": "Pengguna tetap bisa mencatat tanpa sinyal. Datanya tersinkron saat internet kembali."
+      },
+      {
+        "title": "Dua bahasa",
+        "text": "Tersedia dalam bahasa Indonesia dan Inggris."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/rekamin-beranda.webp",
+        "alt": "Layar utama Rekamin dengan tombol mikrofon untuk mulai bicara"
+      },
+      {
+        "src": "/images/projects/rekamin-catatan.webp",
+        "alt": "Catatan rapat di Rekamin dengan ringkasan dan daftar tindak lanjut"
+      }
+    ],
+    "links": [
+      {
+        "label": "Unduh di Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.khoirulanam.ainote"
+      },
+      {
+        "label": "Kunjungi rekamin.com",
+        "url": "https://rekamin.com"
+      }
+    ]
+  },
+  {
+    "slug": "website-kelola-dapur",
+    "cover": "/images/projects/1783570590.webp",
+    "category": "system",
+    "title": "Website Kelola Dapur",
+    "summary": "Pengelolaan menu, stok, dan kebutuhan harian dapur.",
+    "description": "Sistem manajemen operasional dapur untuk bisnis kuliner. Stok bahan baku, pesanan dari berbagai kanal, dan resep dikelola di satu tempat."
+  },
+  {
+    "slug": "website-layanan-digital-masyarakat",
+    "cover": "/images/projects/1783570512.webp",
+    "category": "website",
+    "title": "Website Layanan Digital Masyarakat",
+    "summary": "Portal layanan dan data warga untuk pemerintah desa.",
+    "description": "Pusat layanan administrasi terpadu untuk pemerintah desa, dibuat agar pengurusan layanan warga lebih ringkas."
+  },
+  {
+    "slug": "website-panen-pro",
+    "cover": "/images/projects/1783570434.webp",
+    "category": "system",
+    "title": "Website Panen Pro",
+    "summary": "Pencatatan pemanen, absensi, dan target panen.",
+    "description": "Platform informasi dan manajemen pertanian yang menghubungkan petani, pengepul, dan pembeli, dilengkapi panduan budidaya berbasis data cuaca."
+  },
+  {
+    "slug": "website-pebeje",
+    "cover": "/images/projects/1783569857.webp",
+    "category": "system",
+    "title": "Website Pebeje",
+    "summary": "Sistem informasi pengadaan barang dan jasa beserta dokumennya.",
+    "description": "Sistem informasi untuk mengelola pengadaan barang dan jasa oleh perangkat desa, beserta dokumen yang diperlukan."
+  },
+  {
+    "slug": "website-jaritmas",
+    "cover": "/images/projects/1783569256.webp",
+    "category": "website",
+    "title": "Website Jaritmas",
+    "summary": "Website pendukung layanan internet desa.",
+    "description": "Website pendukung layanan internet desa.",
+    "metaText": "Website Jaritmas, situs pendukung layanan internet desa. Salah satu proyek website yang dikerjakan Firstudio, software house di Semarang."
+  },
+  {
+    "slug": "skmku-website-kelulusan-prodi-kesehatan-masyarakat",
+    "cover": "/images/projects/1783567125.webp",
+    "category": "system",
+    "title": "SKMKU (Website Kelulusan Prodi Kesehatan Masyarakat)",
+    "summary": "Sistem informasi skripsi dan SKPI untuk Prodi Kesehatan Masyarakat UDINUS.",
+    "description": "Sistem informasi untuk mengelola skripsi dan SKPI di Program Studi Sarjana Kesehatan Masyarakat, Universitas Dian Nuswantoro."
+  },
+  {
+    "slug": "website-siprosemar",
+    "cover": "/images/projects/1783566963.webp",
+    "category": "system",
+    "title": "Website Siprosemar",
+    "summary": "Pemantauan dan evaluasi kegiatan layanan posyandu.",
+    "description": "Sistem Informasi Profil Posyandu untuk memantau dan mengevaluasi kegiatan layanan posyandu. Datanya menjadi dasar penyusunan kebijakan kesehatan yang sesuai kebutuhan masyarakat.",
+    "metaText": "Sistem Informasi Profil Posyandu untuk memantau dan mengevaluasi layanan posyandu sebagai dasar kebijakan kesehatan masyarakat."
+  },
+  {
+    "slug": "analisa-asuransi-kebakaran",
+    "cover": "/images/projects/1783566150.webp",
+    "category": "system",
+    "title": "Analisa Asuransi Kebakaran",
+    "summary": "Simulasi dan perbandingan produk asuransi kebakaran.",
+    "description": "Alat bantu simulasi dan perbandingan produk asuransi dari berbagai penyedia.",
+    "metaText": "Alat bantu simulasi dan perbandingan produk asuransi kebakaran dari berbagai penyedia. Sistem web yang dikerjakan Firstudio di Semarang."
+  },
+  {
+    "slug": "website-gym-no-limit",
+    "cover": "/images/projects/1783565970.webp",
+    "category": "website",
+    "title": "Website Gym No Limit",
+    "summary": "Informasi program latihan, fasilitas, dan kelas gym.",
+    "description": "Company profile gym yang memuat program latihan, fasilitas, kelas, event, dan kontak, supaya calon member cepat menemukan informasinya."
+  },
+  {
+    "slug": "website-pelaporan-insiden-keselamatan-pasien",
+    "cover": "/images/projects/1783565303.webp",
+    "category": "system",
+    "title": "Website Pelaporan Insiden Keselamatan Pasien",
+    "summary": "Pusat pelaporan insiden internal dan eksternal.",
+    "description": "Sistem informasi yang menjadi pusat pelaporan insiden keselamatan pasien, baik internal maupun eksternal."
+  },
+  {
+    "slug": "website-kearifan-lokal-kandangan",
+    "cover": "/images/projects/1783565224.webp",
+    "category": "website",
+    "title": "Website Kearifan Lokal Kandangan",
+    "summary": "Dokumentasi, promosi, dan penjualan produk khas Kandangan.",
+    "description": "Situs untuk mendokumentasikan, mempromosikan, dan menjual produk yang berkaitan dengan kearifan lokal Kandangan."
+  },
+  {
+    "slug": "website-crm",
+    "cover": "/images/projects/1783565090.webp",
+    "category": "system",
+    "title": "Website CRM",
+    "summary": "Data dan hubungan pelanggan dalam satu sistem terpusat.",
+    "description": "Sistem Customer Relationship Management (CRM) untuk mengelola interaksi, data, dan hubungan dengan pelanggan secara terpusat."
+  },
+  {
+    "slug": "eling-bening",
+    "cover": "/images/projects/1775570440.webp",
+    "category": "system",
+    "title": "Website Ticketing dan Booking Eling Bening",
+    "summary": "Tiket masuk, tiket kolam renang, dan booking resort.",
+    "description": "Sistem informasi dan reservasi untuk tempat wisata di Ambarawa. Pengunjung bisa membeli tiket masuk dan tiket kolam renang, serta memesan resort."
+  },
+  {
+    "slug": "saga-seragam",
+    "cover": "/images/projects/1775570464.webp",
+    "category": "website",
+    "title": "Company Profile Saga Seragam",
+    "summary": "Profil penyedia seragam untuk instansi dan perusahaan.",
+    "description": "Company profile penyedia seragam untuk instansi pemerintah, fasilitas kesehatan, pendidikan, dan korporasi."
+  },
+  {
+    "slug": "sazime-print",
+    "cover": "/images/projects/1771395667.webp",
+    "category": "system",
+    "title": "SAZIME Print",
+    "summary": "Katalog dan pesanan khusus untuk usaha percetakan.",
+    "description": "Website percetakan dengan sistem manajemen produk, mulai dari katalog sampai pesanan khusus."
+  },
+  {
+    "slug": "sazime-company-profile",
+    "cover": "/images/projects/1771395292.webp",
+    "category": "website",
+    "title": "SAZIME Company Profile",
+    "summary": "Profil satu halaman berisi identitas, layanan, dan kontak.",
+    "description": "Landing page company profile yang merangkum identitas, layanan, dan keunggulan SAZIME dalam satu halaman."
+  },
+  {
+    "slug": "cms-landing-sazime",
+    "cover": "/images/projects/1771394714.webp",
+    "category": "system",
+    "title": "CMS Company Profile Sazime",
+    "summary": "Menyusun halaman dengan drag-and-drop, tanpa coding.",
+    "description": "CMS drag-and-drop untuk menyusun teks, gambar, formulir kontak, dan tombol di halaman company profile tanpa coding."
+  },
+  {
+    "slug": "website-solusi-percetakan-alat-tulis",
+    "cover": "/images/projects/1767346894.webp",
+    "category": "website",
+    "title": "Website Layanan Percetakan & Alat Tulis",
+    "summary": "Layanan cetak digital, offset, dan alat tulis dalam satu website.",
+    "description": "Website layanan percetakan digital dan offset, sekaligus kebutuhan alat tulis kantor dan sekolah."
+  },
+  {
+    "slug": "website-haji-qurban-makkah",
+    "cover": "/images/projects/1763795464.webp",
+    "category": "website",
+    "title": "Website Haji Qurban Makkah",
+    "summary": "Pemesanan layanan haji dan qurban secara online.",
+    "description": "Pemesanan layanan haji dan qurban secara online.",
+    "metaText": "Website Haji Qurban Makkah untuk pemesanan layanan haji dan qurban secara online. Dikerjakan oleh Firstudio, software house di Semarang."
+  },
+  {
+    "slug": "crmfirstudioid",
+    "cover": "/images/projects/1763688584.webp",
+    "category": "website",
+    "title": "Website Wisesa Photography",
+    "summary": "Galeri portofolio dan layanan fotografi.",
+    "description": "Galeri portofolio fotografi profesional yang menampilkan karya terbaik dan detail layanannya.",
+    "metaText": "Website Wisesa Photography: galeri portofolio fotografi profesional yang menampilkan karya terbaik dan detail layanannya. Dikerjakan oleh Firstudio."
+  }
+]

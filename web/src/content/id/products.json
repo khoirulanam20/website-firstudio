@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "daycareai",
+    "title": "DaycareAI",
+    "text": "Satu platform untuk admin, guru, dan orang tua di PAUD dan daycare.",
+    "menuText": "Platform untuk admin, guru, dan orang tua di PAUD dan daycare.",
+    "url": "https://daycare.ai.id",
+    "domain": "daycare.ai.id",
+    "image": "/images/products/daycareai.png"
+  },
+  {
+    "slug": "rekamin",
+    "title": "Rekamin",
+    "text": "Anda bicara, Rekamin menuliskannya: catatan rapi, ringkasan, dan tindak lanjut.",
+    "menuText": "Anda bicara, Rekamin menuliskannya jadi catatan dan ringkasan.",
+    "url": "https://rekamin.com",
+    "domain": "rekamin.com",
+    "image": "/images/products/rekamin.png"
+  }
+]

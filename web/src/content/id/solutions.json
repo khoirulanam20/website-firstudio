@@ -1,0 +1,786 @@
+[
+  {
+    "slug": "ai-integration",
+    "icon": "ai",
+    "title": "AI Integration",
+    "metaTitle": "Jasa Integrasi AI, Chatbot & AI Agent Bisnis",
+    "metaText": "Jasa integrasi AI untuk perusahaan: chatbot WhatsApp dan website, AI agent, dan knowledge base yang menjawab dari data Anda sendiri. Konsultasi gratis.",
+    "summary": "Chatbot, AI agent, dan knowledge base yang menjawab dari dokumen dan data perusahaan Anda. Cocok untuk layanan pelanggan 24 jam, pencarian dokumen internal, dan rekap laporan otomatis.",
+    "short": "Chatbot, AI agent, dan knowledge base yang menjawab dari dokumen dan data perusahaan Anda.",
+    "heroTitle": "AI yang tersambung ke data dan\nsistem perusahaan Anda",
+    "heroText": "Jasa integrasi AI untuk perusahaan: chatbot, AI agent, dan knowledge base yang menjawab dari dokumen dan data Anda sendiri.",
+    "problems": [
+      {
+        "icon": "chat",
+        "title": "Pertanyaan yang sama dijawab berulang",
+        "text": "Tim layanan pelanggan menghabiskan waktu menjawab hal yang sama setiap hari, termasuk di luar jam kerja."
+      },
+      {
+        "icon": "doc",
+        "title": "Dokumen ada, tapi sulit dicari",
+        "text": "SOP, kontrak, dan laporan tersebar di banyak folder. Mencari satu jawaban bisa memakan waktu lama."
+      },
+      {
+        "icon": "chart",
+        "title": "Laporan direkap secara manual",
+        "text": "Data ditarik dari beberapa sistem lalu dirapikan di Excel setiap minggu sebelum bisa dibaca pimpinan."
+      }
+    ],
+    "items": [
+      {
+        "slug": "chatbot-layanan-pelanggan",
+        "title": "Chatbot Layanan Pelanggan",
+        "short": "Menjawab pelanggan di WhatsApp dan website 24 jam.",
+        "text": "Menjawab pelanggan di WhatsApp dan website 24 jam, dengan jawaban dari data produk dan kebijakan Anda.",
+        "page": {
+          "metaTitle": "Jasa Pembuatan Chatbot WhatsApp & Website",
+          "metaText": "Jasa pembuatan chatbot WhatsApp dan website berbasis AI yang menjawab pelanggan 24 jam dari data produk dan kebijakan Anda. Konsultasi awal gratis.",
+          "heroTitle": "Jasa pembuatan chatbot\nWhatsApp dan website",
+          "heroText": "Chatbot AI yang menjawab pelanggan 24 jam dari data produk dan kebijakan Anda, lengkap dengan sumber jawabannya.",
+          "problems": [
+            {
+              "icon": "chat",
+              "title": "Pesan di luar jam kerja tidak terbalas",
+              "text": "Calon pembeli bertanya malam hari, lalu baru dibalas besok saat minatnya sudah lewat."
+            },
+            {
+              "icon": "doc",
+              "title": "Jawaban tiap admin berbeda",
+              "text": "Syarat, garansi, dan ketentuan dijelaskan dengan versi masing-masing karena tidak ada satu acuan."
+            },
+            {
+              "icon": "chart",
+              "title": "Admin kewalahan saat ramai",
+              "text": "Pertanyaan sederhana menumpuk bersama keluhan yang seharusnya didahulukan."
+            }
+          ],
+          "includes": [
+            {
+              "title": "WhatsApp dan website",
+              "text": "Asisten yang sama menjawab di kedua tempat, seperti pada Chatbot CS 24/7 yang kami buat untuk melayani calon klien kapan saja."
+            },
+            {
+              "title": "Jawaban dari data Anda",
+              "text": "Chatbot membaca dokumen produk, kebijakan, dan daftar pertanyaan yang Anda izinkan."
+            },
+            {
+              "title": "Sumber jawaban",
+              "text": "Jawaban disertai dokumen asalnya, jadi tim Anda bisa memeriksa dan memperbaiki isinya."
+            },
+            {
+              "title": "Batas kewenangan",
+              "text": "Tindakan yang berisiko, misalnya mengubah pesanan, bisa dibuat menunggu persetujuan orang."
+            },
+            {
+              "title": "Tersambung ke sistem Anda",
+              "text": "Lewat API, chatbot bisa dihubungkan ke sistem yang sudah berjalan, misalnya untuk memeriksa stok atau pesanan."
+            },
+            {
+              "title": "Pengujian dan pelatihan",
+              "text": "Kami menguji chatbot bersama tim Anda dengan pertanyaan yang biasa masuk, lalu melatih tim untuk mengelolanya."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Apa bedanya dengan balasan otomatis WhatsApp?",
+              "a": "Balasan otomatis mengirim teks yang sama untuk keadaan tertentu. Chatbot AI memahami pertanyaan yang ditulis dengan cara berbeda, lalu menyusun jawaban dari dokumen Anda."
+            },
+            {
+              "q": "Bagaimana kalau chatbot salah menjawab?",
+              "a": "Risiko itu tetap ada, jadi kami menyertakan sumber jawaban, menguji bersama tim Anda, dan membatasi tindakan yang boleh dilakukan tanpa persetujuan orang."
+            },
+            {
+              "q": "Apakah data perusahaan kami aman?",
+              "a": "Data Anda tetap berada di sistem Anda. Chatbot hanya membaca data yang Anda izinkan."
+            },
+            {
+              "q": "Apa yang perlu kami siapkan?",
+              "a": "Pertanyaan yang sering masuk, informasi produk, dan kebijakan yang berlaku. Kalau dokumennya belum rapi, kami memetakannya dulu di tahap audit."
+            },
+            {
+              "q": "Kapan kami membutuhkan AI Agent, bukan chatbot?",
+              "a": "Chatbot menjawab pertanyaan. AI Agent menjalankan tugas, misalnya memeriksa data pesanan atau membuat laporan. Kami menyarankannya hanya kalau prosesnya memang membutuhkan."
+            },
+            {
+              "q": "Berapa lama membuat chatbot?",
+              "a": "Tergantung jumlah dokumen dan sistem yang disambungkan. Jadwalnya ditulis di tahap Proposal & Roadmap, jadi Anda mengetahuinya sebelum pengerjaan dimulai."
+            },
+            {
+              "q": "Apakah harus mengganti sistem yang sudah ada?",
+              "a": "Tidak harus. Kami memetakan sistem dan data yang sudah Anda pakai, lalu menyambungkan chatbot ke sana kalau memang dibutuhkan."
+            }
+          ],
+          "related": [
+            "chatbot-cs-247"
+          ],
+          "articles": [
+            "ai-chatbot",
+            "ai-agent-untuk-bisnis-apa-bedanya-dengan-chatbot-ai-biasa",
+            "agentic-ai-2026-tren-teknologi-yang-bikin-bisnis-bisa-kerja-sendiri-bukan-sekadar-chatbot"
+          ]
+        }
+      },
+      {
+        "slug": "ai-agent",
+        "title": "AI Agent",
+        "short": "Menjalankan tugas berulang di sistem internal.",
+        "text": "Menjalankan tugas berulang: mengecek stok, membuat tiket, atau mengisi data ke sistem internal."
+      },
+      {
+        "slug": "knowledge-base-perusahaan",
+        "title": "Knowledge Base Perusahaan",
+        "short": "Jawaban dari dokumen perusahaan beserta sumbernya.",
+        "text": "Karyawan bertanya dengan bahasa sehari-hari dan mendapat jawaban beserta dokumen sumbernya."
+      },
+      {
+        "slug": "rekap-laporan-otomatis",
+        "title": "Rekap Laporan Otomatis",
+        "short": "Ringkasan laporan dikirim terjadwal.",
+        "text": "Ringkasan penjualan, operasional, atau keuangan dikirim terjadwal tanpa direkap manual."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah data perusahaan kami aman?",
+        "a": "Data Anda tetap berada di sistem Anda. AI hanya membaca data yang Anda izinkan, dan aksesnya mengikuti hak akses tiap pengguna."
+      },
+      {
+        "q": "Berapa lama pengerjaannya?",
+        "a": "Tergantung lingkup kerjanya. Jadwal ditulis di tahap Proposal & Roadmap, jadi Anda mengetahuinya sebelum pengerjaan dimulai."
+      },
+      {
+        "q": "Apakah harus mengganti sistem yang sudah ada?",
+        "a": "Tidak harus. Kami memetakan sistem yang sudah berjalan, lalu menyambungkan solusi ke sistem dan data tersebut."
+      },
+      {
+        "q": "Bagaimana kalau jawaban AI salah?",
+        "a": "Jawaban disertai dokumen sumbernya, jadi tim Anda bisa memeriksanya. Tindakan yang berisiko bisa dibuat menunggu persetujuan orang."
+      },
+      {
+        "q": "Apakah konsultasinya bisa online?",
+        "a": "Bisa, lewat Zoom atau Google Meet. Kami juga bisa datang ke kantor Anda."
+      },
+      {
+        "q": "Apakah ada pendampingan setelah sistem berjalan?",
+        "a": "Ada. Serah terima disertai pelatihan untuk tim Anda. Cakupan pemeliharaan setelah itu ditulis di perjanjian kerja."
+      }
+    ],
+    "related": [
+      "chatbot-cs-247",
+      "aplikasi-pos-manajemen-inventaris-bengkel",
+      "website-kelola-dapur"
+    ],
+    "articles": [
+      "ai-agent-untuk-bisnis-apa-bedanya-dengan-chatbot-ai-biasa",
+      "agentic-ai-2026-tren-teknologi-yang-bikin-bisnis-bisa-kerja-sendiri-bukan-sekadar-chatbot",
+      "10-tren-teknologi-2027-versi-gartner-mana-yang-perlu-diperhatikan-pemilik-bisnis"
+    ]
+  },
+  {
+    "slug": "sistem-berbasis-web",
+    "icon": "web",
+    "title": "Sistem Berbasis Web",
+    "metaTitle": "Jasa Pembuatan Sistem Informasi Berbasis Web",
+    "metaText": "Jasa pembuatan sistem informasi berbasis web: dashboard, CRM, ERP, dan aplikasi kasir (POS) sesuai alur kerja Anda. Umumnya selesai 4 sampai 12 minggu.",
+    "summary": "Dashboard, CRM, POS, dan sistem internal yang mengikuti alur kerja Anda. Data cukup diinput sekali dan bisa dipakai semua divisi.",
+    "short": "Dashboard, CRM, POS, dan sistem internal yang mengikuti alur kerja Anda.",
+    "heroTitle": "Sistem berbasis web\nuntuk semua divisi Anda",
+    "heroText": "Jasa pembuatan sistem informasi yang mengikuti alur kerja Anda: dashboard, CRM, ERP, dan POS. Data cukup diinput sekali dan bisa dipakai semua divisi.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "Data tersebar di banyak file",
+        "text": "Tiap divisi punya file Excel sendiri. Angkanya berbeda, dan tidak jelas mana yang terbaru."
+      },
+      {
+        "icon": "chart",
+        "title": "Stok dan penjualan tidak cocok",
+        "text": "Penjualan dicatat di satu tempat, stok di tempat lain. Selisihnya baru ketahuan saat stock opname."
+      },
+      {
+        "icon": "chat",
+        "title": "Persetujuan lewat chat",
+        "text": "Pengajuan dikirim lewat pesan pribadi, lalu tertimbun. Riwayatnya sulit dicari lagi."
+      }
+    ],
+    "items": [
+      {
+        "slug": "dashboard-pelaporan",
+        "title": "Dashboard & Pelaporan",
+        "short": "Angka penting dari semua divisi di satu layar.",
+        "text": "Angka penting dari semua divisi di satu layar, diambil langsung dari data transaksi."
+      },
+      {
+        "slug": "crm",
+        "title": "CRM",
+        "short": "Data pelanggan dan riwayat komunikasi di satu tempat.",
+        "text": "Data pelanggan dan riwayat komunikasi di satu tempat, jadi tim bisa melanjutkan percakapan rekan lain."
+      },
+      {
+        "slug": "pos-inventaris",
+        "title": "POS & Inventaris",
+        "short": "Kasir dan stok yang saling tersambung.",
+        "text": "Aplikasi kasir dan stok yang saling tersambung. Stok berkurang saat barang terjual.",
+        "page": {
+          "metaTitle": "Jasa Pembuatan Aplikasi Kasir (POS) & Stok",
+          "metaText": "Jasa pembuatan aplikasi kasir (POS) berbasis web yang tersambung ke stok, kartu stok, dan laporan penjualan. Umumnya selesai 4 sampai 12 minggu.",
+          "heroTitle": "Jasa pembuatan aplikasi kasir\nyang tersambung ke stok",
+          "heroText": "Aplikasi kasir (POS) berbasis web yang mengikuti cara usaha Anda berjualan. Stok berkurang saat barang terjual, dan laporan terbentuk dari transaksinya.",
+          "problems": [
+            {
+              "icon": "doc",
+              "title": "Nota disalin ulang tiap malam",
+              "text": "Penjualan ditulis di nota, lalu diketik lagi untuk laporan. Salah ketik sulit dilacak."
+            },
+            {
+              "icon": "chart",
+              "title": "Barang habis tanpa peringatan",
+              "text": "Stok baru diperiksa saat pelanggan menanyakannya, jadi pembelian ulang terlambat."
+            },
+            {
+              "icon": "chat",
+              "title": "Aplikasi siap pakai tidak cocok",
+              "text": "Usaha yang menjual jasa dan barang sekaligus terpaksa mencatat salah satunya di luar aplikasi kasir."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Transaksi kasir",
+              "text": "Jasa dan barang dicatat dalam satu transaksi, seperti di sistem yang kami buat untuk bengkel Aneka Jaya Motor."
+            },
+            {
+              "title": "Stok dan peringatannya",
+              "text": "Stok berkurang otomatis saat transaksi, dan sistem memberi tanda saat barang hampir habis."
+            },
+            {
+              "title": "Kartu stok dan stock opname",
+              "text": "Riwayat keluar masuk barang tersimpan, jadi selisih saat penghitungan bisa ditelusuri."
+            },
+            {
+              "title": "Persetujuan",
+              "text": "Pengajuan yang perlu izin masuk ke satu daftar persetujuan, tidak tercecer di percakapan."
+            },
+            {
+              "title": "Laporan penjualan",
+              "text": "Rekap harian, mingguan, dan bulanan diambil langsung dari transaksi dan bisa dibuka pemilik kapan saja."
+            },
+            {
+              "title": "Resep dan bahan baku",
+              "text": "Untuk usaha kuliner, stok bahan baku, resep, dan pesanan dari berbagai kanal bisa dikelola di satu tempat, seperti pada Kelola Dapur."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Apa bedanya dengan aplikasi kasir siap pakai?",
+              "a": "Aplikasi siap pakai cocok untuk alur jualan yang umum. Aplikasi khusus dipilih saat Anda punya aturan sendiri, misalnya menggabungkan jasa dan barang, atau membutuhkan persetujuan untuk pengajuan tertentu."
+            },
+            {
+              "q": "Perangkat apa yang dibutuhkan?",
+              "a": "Sistemnya berbasis web, jadi dibuka lewat browser. Kalau Anda memakai printer nota atau pemindai barcode, sebutkan saat konsultasi supaya kami periksa kecocokannya."
+            },
+            {
+              "q": "Apakah data stok di Excel bisa dipindahkan?",
+              "a": "Bisa dibahas sejak tahap audit. Kami memeriksa bentuk datanya lebih dulu, lalu menuliskan cara pemindahannya di proposal."
+            },
+            {
+              "q": "Berapa lama membuat aplikasi kasir khusus?",
+              "a": "Sistem web khusus umumnya selesai dalam 4 sampai 12 minggu, tergantung jumlah modulnya. Anda melihat hasilnya bertahap lewat demo berkala."
+            },
+            {
+              "q": "Bisakah dipakai oleh beberapa bagian sekaligus?",
+              "a": "Bisa. Di sistem bengkel yang kami bangun, kasir, bagian gudang, dan pemilik memakai sistem yang sama setiap hari untuk keperluan yang berbeda."
+            },
+            {
+              "q": "Apakah ada pelatihan untuk karyawan?",
+              "a": "Ada. Kami menguji sistem bersama tim Anda, lalu menyerahkannya lengkap dengan pelatihan. Pemeliharaan setelah itu mencakup pembaruan rutin, backup, dan bantuan teknis sesuai perjanjian kerja."
+            }
+          ],
+          "related": [
+            "aplikasi-pos-manajemen-inventaris-bengkel",
+            "website-kelola-dapur"
+          ],
+          "articles": [
+            "transformasi-bisnis-mengapa-sistem-stok-otomatis-integrasi-finansial-adalah-kunci-utama",
+            "kapan-perusahaan-harus-beralih-dari-excel-ke-sistem-erp",
+            "sistem-yang-tepat-bantu-kerja-lebih-cepat"
+          ]
+        }
+      },
+      {
+        "slug": "sistem-internal",
+        "title": "Sistem Internal",
+        "short": "Alur persetujuan, arsip, dan proses khusus perusahaan.",
+        "text": "Alur persetujuan, arsip, dan proses khusus perusahaan yang tidak ada di aplikasi siap pakai."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Berapa lama pengerjaannya?",
+        "a": "Sistem web khusus umumnya selesai dalam 4 sampai 12 minggu, tergantung jumlah modulnya. Jadwal pastinya ditulis di proposal."
+      },
+      {
+        "q": "Apakah data lama bisa dipindahkan?",
+        "a": "Bisa dibahas sejak tahap audit. Kami memeriksa bentuk datanya dulu, lalu menuliskan cara pemindahannya di proposal."
+      },
+      {
+        "q": "Apakah kami bisa meminta perubahan saat pengerjaan?",
+        "a": "Bisa. Kami membangun bertahap dengan demo berkala, dan perbaikan ditangani di tahap pengujian sebelum rilis."
+      },
+      {
+        "q": "Apakah harus mengganti sistem yang sudah ada?",
+        "a": "Tidak harus. Kami memetakan sistem yang sudah berjalan, lalu menyambungkan solusi ke sistem dan data tersebut."
+      },
+      {
+        "q": "Bagaimana sistem pembayarannya?",
+        "a": "Dibayar bertahap sesuai kemajuan proyek. Pembagian tahap dan jumlahnya ditulis di proposal sebelum pengerjaan dimulai. Bisa lewat transfer bank, e-wallet, atau virtual account."
+      },
+      {
+        "q": "Bagaimana dengan pemeliharaan setelah rilis?",
+        "a": "Ada. Paket pemeliharaan mencakup pembaruan rutin, backup, dan bantuan teknis. Cakupan, masa dukungan, dan biayanya ditulis di perjanjian kerja."
+      },
+      {
+        "q": "Teknologi apa yang dipakai?",
+        "a": "Laravel, React, dan Node.js, dipilih sesuai kebutuhan sistemnya. Sistem juga bisa dihubungkan ke aplikasi lain lewat API."
+      }
+    ],
+    "related": [
+      "aplikasi-pos-manajemen-inventaris-bengkel",
+      "website-kelola-dapur",
+      "website-crm"
+    ],
+    "articles": [
+      "kapan-perusahaan-harus-beralih-dari-excel-ke-sistem-erp",
+      "mengapa-integrasi-api-bisa-menghemat-pekerjaan-administrasi-perusahaan",
+      "mengapa-sistem-perusahaan-tidak-saling-terhubung-mengenal-digital-silos-dan-dampaknya-bagi-bisnis"
+    ]
+  },
+  {
+    "slug": "mobile-apps",
+    "icon": "mobile",
+    "title": "Mobile Apps",
+    "metaTitle": "Jasa Pembuatan Aplikasi Mobile Android & iOS",
+    "metaText": "Jasa pembuatan aplikasi Android dan iOS untuk pelanggan maupun tim lapangan, terhubung ke sistem Anda. Dibantu sampai rilis di Google Play dan App Store.",
+    "summary": "Aplikasi Android dan iOS untuk pelanggan maupun tim lapangan, terhubung langsung ke sistem internal Anda.",
+    "short": "Aplikasi Android dan iOS yang terhubung langsung ke sistem internal Anda.",
+    "heroTitle": "Aplikasi Android dan iOS\nuntuk pelanggan dan tim Anda",
+    "heroText": "Jasa pembuatan aplikasi mobile yang terhubung langsung ke sistem internal Anda. Satu aplikasi untuk Android dan iOS, dibantu sampai rilis.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "Data lapangan dicatat dua kali",
+        "text": "Tim mencatat di kertas, lalu mengetik ulang di kantor. Laporan jadi terlambat."
+      },
+      {
+        "icon": "chat",
+        "title": "Pelanggan harus bertanya dulu",
+        "text": "Status pesanan dan jadwal hanya bisa diketahui dengan menghubungi admin."
+      },
+      {
+        "icon": "chart",
+        "title": "Aplikasi terpisah dari sistem kantor",
+        "text": "Data di aplikasi dan di kantor berbeda, jadi harus dicocokkan secara manual."
+      }
+    ],
+    "items": [
+      {
+        "slug": "aplikasi-android",
+        "title": "Aplikasi Android",
+        "short": "Untuk pelanggan maupun karyawan pengguna Android.",
+        "text": "Untuk pelanggan maupun karyawan pengguna Android, dirilis lewat Google Play atau dipasang khusus untuk tim Anda."
+      },
+      {
+        "slug": "aplikasi-ios",
+        "title": "Aplikasi iOS",
+        "short": "Untuk pengguna iPhone dan iPad.",
+        "text": "Untuk pengguna iPhone dan iPad, dirilis lewat App Store."
+      },
+      {
+        "slug": "aplikasi-tim-lapangan",
+        "title": "Aplikasi Tim Lapangan",
+        "short": "Input data langsung dari lokasi kerja.",
+        "text": "Input data langsung dari lokasi kerja, dan hasilnya masuk ke sistem kantor yang sama."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Apakah satu aplikasi bisa dipakai di Android dan iOS?",
+        "a": "Bisa. Kami memakai teknologi lintas platform (Flutter atau React Native), jadi satu kode dipakai untuk keduanya."
+      },
+      {
+        "q": "Berapa lama pengerjaannya?",
+        "a": "Tergantung jumlah fiturnya. Aplikasi sederhana umumnya selesai dalam 6 sampai 8 minggu, dan yang lebih besar bisa 16 minggu atau lebih."
+      },
+      {
+        "q": "Siapa yang mengurus rilis ke Google Play dan App Store?",
+        "a": "Kami membantu menyiapkan akun developer dan proses pengajuannya. Biaya akun dari Google dan Apple dibayar terpisah."
+      },
+      {
+        "q": "Bagaimana sistem pembayarannya?",
+        "a": "Dibayar bertahap sesuai kemajuan proyek. Pembagian tahap dan jumlahnya ditulis di proposal sebelum pengerjaan dimulai. Bisa lewat transfer bank, e-wallet, atau virtual account."
+      },
+      {
+        "q": "Bagaimana dengan pemeliharaan setelah rilis?",
+        "a": "Ada. Paket pemeliharaan mencakup perbaikan bug, penyesuaian versi OS terbaru, dan bantuan teknis. Cakupan, masa dukungan, dan biayanya ditulis di perjanjian kerja."
+      }
+    ],
+    "related": [
+      "rekamin"
+    ],
+    "articles": [
+      "vibe-coding-2026-bikin-aplikasi-secepat-kilat-dengan-ai-tapi-sudah-siap-dipakai-bisnis",
+      "mengapa-integrasi-api-bisa-menghemat-pekerjaan-administrasi-perusahaan",
+      "sistem-yang-tepat-bantu-kerja-lebih-cepat"
+    ]
+  },
+  {
+    "slug": "pembuatan-website",
+    "icon": "site",
+    "title": "Pembuatan Website",
+    "metaTitle": "Jasa Pembuatan Website Semarang Siap SEO",
+    "metaText": "Jasa pembuatan website di Semarang: company profile, landing page, dan toko online yang cepat dimuat dan siap SEO. Umumnya selesai 1 sampai 3 minggu.",
+    "summary": "Company profile, landing page, dan toko online yang cepat dimuat, siap SEO, dan mudah dikelola sendiri oleh tim Anda.",
+    "short": "Website yang cepat dimuat, siap SEO, dan mudah dikelola sendiri oleh tim Anda.",
+    "heroTitle": "Jasa pembuatan website\nyang bisa Anda kelola sendiri",
+    "heroText": "Company profile, landing page, dan toko online yang cepat dimuat dan siap SEO. Dikerjakan oleh tim kami di Semarang.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "Isi website sudah lama",
+        "text": "Layanan dan kontak di website tidak lagi sesuai, karena mengubahnya harus lewat developer."
+      },
+      {
+        "icon": "chart",
+        "title": "Sulit ditemukan di Google",
+        "text": "Calon pelanggan mencari layanan Anda, tetapi yang muncul justru situs lain."
+      },
+      {
+        "icon": "chat",
+        "title": "Pengunjung datang, lalu pergi",
+        "text": "Halaman lama dimuat dan tidak jelas langkah berikutnya, jadi pengunjung tidak menghubungi Anda."
+      }
+    ],
+    "items": [
+      {
+        "slug": "company-profile",
+        "title": "Company Profile",
+        "short": "Profil perusahaan, layanan, dan portofolio.",
+        "text": "Profil perusahaan, layanan, dan portofolio, dengan halaman pengelola untuk memperbarui isinya sendiri.",
+        "page": {
+          "metaTitle": "Jasa Pembuatan Website Company Profile",
+          "metaText": "Jasa pembuatan website company profile: profil, layanan, portofolio, dan kontak yang bisa Anda perbarui sendiri. Umumnya selesai 1 sampai 3 minggu.",
+          "heroTitle": "Jasa pembuatan website\ncompany profile",
+          "heroText": "Situs resmi yang menjelaskan siapa Anda, apa yang Anda kerjakan, dan cara menghubungi Anda. Isinya bisa diperbarui tim Anda tanpa coding.",
+          "problems": [
+            {
+              "icon": "doc",
+              "title": "Profil masih berupa PDF",
+              "text": "Setiap calon klien dikirimi berkas yang sama. Saat layanan atau kontak berubah, berkas lama tetap beredar."
+            },
+            {
+              "icon": "chat",
+              "title": "Hal dasar harus ditanyakan dulu",
+              "text": "Layanan, lokasi, dan cara memesan tidak tertulis di satu tempat, jadi calon klien menunggu balasan untuk hal sederhana."
+            },
+            {
+              "icon": "chart",
+              "title": "Nama Anda dicari, situsnya tidak ada",
+              "text": "Calon klien yang memeriksa perusahaan Anda hanya menemukan akun media sosial, tanpa sumber resmi."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Profil dan identitas",
+              "text": "Bidang usaha, sejarah singkat, dan legalitas yang ingin Anda tampilkan, disusun supaya mudah dibaca di ponsel."
+            },
+            {
+              "title": "Halaman layanan",
+              "text": "Tiap layanan mendapat penjelasannya sendiri, jadi calon klien dan mesin pencari memahami apa yang Anda tawarkan."
+            },
+            {
+              "title": "Portofolio atau fasilitas",
+              "text": "Tempat menampilkan hasil kerja, klien, atau fasilitas. Di website Gym No Limit, bagian ini memuat program latihan, kelas, dan event."
+            },
+            {
+              "title": "Kontak yang mudah ditemukan",
+              "text": "Alamat, jam buka, WhatsApp, dan formulir bisa dicapai dari setiap halaman."
+            },
+            {
+              "title": "Halaman pengelola",
+              "text": "Tim Anda mengubah teks dan gambar sendiri, tanpa menunggu developer."
+            },
+            {
+              "title": "Dasar SEO",
+              "text": "Judul, deskripsi, dan peta situs disiapkan sejak awal supaya halaman Anda bisa ditemukan di Google."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Apa saja isi website company profile?",
+              "a": "Umumnya profil perusahaan, daftar layanan, portofolio, dan kontak. Untuk Saga Seragam, misalnya, situsnya memperkenalkan penyedia seragam bagi instansi pemerintah, fasilitas kesehatan, pendidikan, dan korporasi. Isi akhirnya kami susun bersama Anda."
+            },
+            {
+              "q": "Materi apa yang perlu kami siapkan?",
+              "a": "Logo, foto, penjelasan layanan, dan data kontak. Waktu pengerjaan dihitung setelah materi lengkap, jadi materi yang siap lebih awal membuat situsnya selesai lebih cepat."
+            },
+            {
+              "q": "Berapa lama membuat website company profile?",
+              "a": "Umumnya 1 sampai 3 minggu setelah materi lengkap. Kalau Anda membutuhkan fitur di luar profil perusahaan, jadwalnya lebih panjang dan ditulis di proposal."
+            },
+            {
+              "q": "Cukup satu halaman atau perlu beberapa halaman?",
+              "a": "Satu halaman cukup kalau layanannya sedikit, seperti profil SAZIME yang merangkum identitas, layanan, dan keunggulannya. Kalau layanannya banyak, halaman terpisah lebih mudah dibaca dan dicari."
+            },
+            {
+              "q": "Lebih baik memakai WordPress atau dibuat khusus?",
+              "a": "Untuk company profile, WordPress biasanya lebih cepat dan hemat. Kami membangun dari nol dengan Laravel atau React kalau situsnya membutuhkan alur khusus."
+            },
+            {
+              "q": "Apakah domain dan hosting sudah termasuk?",
+              "a": "Belum. Kami membantu memilih dan memasangnya, lalu menuliskan biayanya secara terpisah di proposal supaya Anda tahu apa yang dibayar tiap tahun."
+            }
+          ],
+          "related": [
+            "saga-seragam",
+            "sazime-company-profile",
+            "website-gym-no-limit"
+          ],
+          "articles": [
+            "website-bisnis-di-era-ai-mengapa-website-perlu-disiapkan-agar-bisa-dipahami-mesin-pencari-dan-ai",
+            "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+            "technical-debt-mengapa-website-murah-bisa-menjadi-mahal-di-kemudian-hari"
+          ]
+        }
+      },
+      {
+        "slug": "landing-page",
+        "title": "Landing Page",
+        "short": "Satu halaman untuk satu penawaran.",
+        "text": "Satu halaman untuk satu penawaran, cocok untuk iklan dan peluncuran produk.",
+        "page": {
+          "metaTitle": "Jasa Pembuatan Landing Page Iklan & Promosi",
+          "metaText": "Jasa pembuatan landing page untuk iklan, acara, dan peluncuran produk. Satu penawaran, satu ajakan, cepat dimuat. Umumnya selesai 1 sampai 3 minggu.",
+          "heroTitle": "Jasa pembuatan landing page\nuntuk satu penawaran",
+          "heroText": "Satu halaman dengan satu tujuan: pengunjung memahami penawaran Anda, lalu menghubungi atau mendaftar. Cocok untuk iklan, acara, dan peluncuran produk.",
+          "problems": [
+            {
+              "icon": "chart",
+              "title": "Iklan mengarah ke beranda",
+              "text": "Pengunjung harus mencari sendiri penawaran yang mereka klik, dan sebagian pergi sebelum menemukannya."
+            },
+            {
+              "icon": "chat",
+              "title": "Terlalu banyak pilihan di satu layar",
+              "text": "Menu, banner, dan tautan saling berebut perhatian, jadi langkah berikutnya tidak jelas."
+            },
+            {
+              "icon": "doc",
+              "title": "Ganti promo menunggu developer",
+              "text": "Mengubah satu kalimat atau tombol harus antre, sementara masa promonya terus berjalan."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Susunan pesan",
+              "text": "Penawaran, manfaat, bukti, dan ajakan ditata berurutan, mulai dari hal yang paling ingin diketahui pengunjung."
+            },
+            {
+              "title": "Satu ajakan utama",
+              "text": "Tombol WhatsApp, formulir, atau pendaftaran. Kami memilih satu bersama Anda, lalu menempatkannya di titik yang tepat."
+            },
+            {
+              "title": "Tampilan untuk semua layar",
+              "text": "Teks, tombol, dan formulir diperiksa di ponsel, tablet, dan desktop sebelum halaman dirilis."
+            },
+            {
+              "title": "Cepat dimuat",
+              "text": "Gambar dan kode dibuat ringan supaya pengunjung dari iklan tidak menunggu lama."
+            },
+            {
+              "title": "Pencatatan hasil",
+              "text": "Klik tombol dan kiriman formulir bisa dicatat, jadi Anda tahu berapa pengunjung yang benar-benar menghubungi Anda."
+            },
+            {
+              "title": "Bisa disusun sendiri",
+              "text": "Kalau Anda sering membuat halaman baru, kami bisa menyiapkan CMS drag-and-drop seperti yang kami bangun untuk SAZIME."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Apa bedanya landing page dengan company profile?",
+              "a": "Landing page membahas satu penawaran dan mengarahkan pengunjung ke satu tindakan. Company profile memperkenalkan perusahaan secara utuh, dengan beberapa layanan dan halaman. Keduanya punya fungsi berbeda dan bisa dipakai bersama."
+            },
+            {
+              "q": "Bisakah dipasang di website yang sudah ada?",
+              "a": "Bisa. Halamannya dapat memakai alamat di domain Anda sekarang. Kami memeriksa sistem yang dipakai lebih dulu, lalu menuliskan cara pemasangannya di proposal."
+            },
+            {
+              "q": "Berapa lama membuat landing page?",
+              "a": "Umumnya 1 sampai 3 minggu setelah teks, foto, dan detail penawarannya lengkap. Kalau Anda punya tanggal peluncuran, sebutkan sejak konsultasi pertama."
+            },
+            {
+              "q": "Apakah isinya bisa kami ubah sendiri?",
+              "a": "Bisa, lewat halaman pengelola. Untuk SAZIME, kami membuat CMS yang menyusun teks, gambar, formulir kontak, dan tombol dengan drag-and-drop."
+            },
+            {
+              "q": "Apakah landing page bisa muncul di Google?",
+              "a": "Bisa, karena halamannya disiapkan dengan dasar SEO. Namun satu halaman hanya membahas satu topik. Untuk ditemukan lewat banyak layanan, website dengan beberapa halaman lebih sesuai."
+            },
+            {
+              "q": "Apa yang perlu disiapkan sebelum mulai?",
+              "a": "Penawaran yang jelas, foto atau tangkapan layar produk, dan satu tindakan yang Anda inginkan dari pengunjung. Kalau halamannya untuk iklan, sertakan teks iklannya supaya isi halaman sesuai dengan yang mereka klik."
+            }
+          ],
+          "related": [
+            "sazime-company-profile",
+            "cms-landing-sazime"
+          ],
+          "articles": [
+            "geo-generative-engine-optimization-cara-website-muncul-di-jawaban-ai-seperti-chatgpt-dan-gemini",
+            "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+            "website-bisnis-di-era-ai-mengapa-website-perlu-disiapkan-agar-bisa-dipahami-mesin-pencari-dan-ai"
+          ]
+        }
+      },
+      {
+        "slug": "toko-online",
+        "title": "Toko Online",
+        "short": "Berjualan di website milik sendiri.",
+        "text": "Berjualan di website milik sendiri, tanpa biaya admin dan potongan komisi marketplace.",
+        "page": {
+          "metaTitle": "Jasa Pembuatan Website Toko Online",
+          "metaText": "Jasa pembuatan website toko online milik sendiri: katalog, pesanan khusus, dan data pelanggan tanpa potongan komisi marketplace. Konsultasi awal gratis.",
+          "heroTitle": "Jasa pembuatan website\ntoko online milik sendiri",
+          "heroText": "Katalog, pesanan, dan data pelanggan berada di website Anda, tanpa biaya admin dan potongan komisi marketplace.",
+          "problems": [
+            {
+              "icon": "chart",
+              "title": "Margin berkurang di tiap pesanan",
+              "text": "Biaya admin dan komisi marketplace dipotong dari penjualan, dan besarannya ditentukan platform."
+            },
+            {
+              "icon": "doc",
+              "title": "Hubungan dengan pembeli terbatas",
+              "text": "Pesanan masuk, tetapi sulit mengabari pembeli lama saat ada produk baru karena datanya berada di platform."
+            },
+            {
+              "icon": "chat",
+              "title": "Pesanan khusus dicatat dari chat",
+              "text": "Ukuran, bahan, dan jumlah disalin manual dari percakapan, lalu mudah tertukar."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Katalog produk",
+              "text": "Produk, foto, dan kategori dikelola dari satu halaman pengelola oleh tim Anda sendiri."
+            },
+            {
+              "title": "Pesanan khusus",
+              "text": "Untuk barang yang dibuat sesuai permintaan. Di SAZIME Print, sistemnya menangani katalog sampai pesanan khusus percetakan."
+            },
+            {
+              "title": "Cerita di balik produk",
+              "text": "Website Kearifan Lokal Kandangan mendokumentasikan, mempromosikan, sekaligus menjual produk khas daerahnya di satu tempat."
+            },
+            {
+              "title": "Pembayaran dan pengiriman",
+              "text": "Kami memetakan cara Anda menerima pembayaran dan mengirim barang, lalu menuliskan integrasi yang dibutuhkan di proposal."
+            },
+            {
+              "title": "Stok yang tersambung",
+              "text": "Toko online bisa dihubungkan ke sistem kasir dan inventaris lewat API, supaya stok tidak dicatat dua kali."
+            },
+            {
+              "title": "Halaman produk siap SEO",
+              "text": "Tiap produk punya alamat, judul, dan deskripsi sendiri, jadi bisa ditemukan lewat pencarian."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Apakah kami harus meninggalkan marketplace?",
+              "a": "Tidak harus. Marketplace tetap bisa dipakai untuk menjangkau pembeli baru, sementara website menjadi tempat pelanggan memesan langsung kepada Anda."
+            },
+            {
+              "q": "Apakah benar tidak ada komisi?",
+              "a": "Tidak ada komisi penjualan seperti di marketplace. Biaya yang tetap ada adalah domain, hosting, dan layanan pembayaran kalau Anda memakainya."
+            },
+            {
+              "q": "Berapa lama membuat website toko online?",
+              "a": "Tergantung jumlah fiturnya, dan lebih lama daripada company profile yang umumnya 1 sampai 3 minggu. Jadwalnya ditulis di proposal sebelum pengerjaan dimulai."
+            },
+            {
+              "q": "Bisakah kami menambah produk sendiri?",
+              "a": "Bisa. Tim Anda menambah, mengubah, dan menyembunyikan produk lewat halaman pengelola tanpa coding. Pelatihannya termasuk dalam serah terima."
+            },
+            {
+              "q": "Memakai WordPress atau dibuat khusus?",
+              "a": "Alur jual beli yang umum bisa memakai WordPress. Kalau ada aturan khusus, misalnya harga yang mengikuti ukuran cetak, kami membangunnya dengan Laravel atau React."
+            },
+            {
+              "q": "Materi apa yang perlu kami siapkan?",
+              "a": "Daftar produk dengan foto, harga, dan keterangannya, serta cara pembayaran dan pengiriman yang Anda pakai sekarang. Kalau produknya banyak, susun dalam satu tabel supaya mudah diperiksa."
+            },
+            {
+              "q": "Bagaimana perawatannya setelah rilis?",
+              "a": "Tersedia paket pemeliharaan yang mencakup pembaruan rutin, backup, dan bantuan teknis. Cakupan, masa dukungan, dan biayanya ditulis di perjanjian kerja."
+            }
+          ],
+          "related": [
+            "sazime-print",
+            "website-kearifan-lokal-kandangan"
+          ],
+          "articles": [
+            "ecommerce-website",
+            "kebijakan-pajak-e-commerce-2026-mencapai-10",
+            "transformasi-bisnis-mengapa-sistem-stok-otomatis-integrasi-finansial-adalah-kunci-utama"
+          ]
+        }
+      },
+      {
+        "slug": "portal-informasi",
+        "title": "Portal Informasi",
+        "short": "Berita, dokumen, dan layanan untuk publik.",
+        "text": "Berita, dokumen, dan layanan untuk publik, misalnya untuk kampus dan pemerintah desa."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Pakai WordPress atau dibuat khusus?",
+        "a": "Keduanya bisa. Company profile, landing page, dan blog lebih cepat dan hemat dengan WordPress. Kalau butuh alur khusus, kami bangun dari nol dengan Laravel atau React."
+      },
+      {
+        "q": "Berapa lama pengerjaannya?",
+        "a": "Company profile dan landing page umumnya selesai dalam 1 sampai 3 minggu setelah materi lengkap. Website dengan fitur khusus membutuhkan waktu lebih lama."
+      },
+      {
+        "q": "Apakah isi website bisa kami ubah sendiri?",
+        "a": "Bisa. Website dilengkapi halaman pengelola untuk mengubah teks dan gambar tanpa coding."
+      },
+      {
+        "q": "Apakah domain dan hosting sudah termasuk?",
+        "a": "Belum. Kami membantu memilih dan memasangnya. Biayanya tergantung nama domain dan kebutuhan hosting, dan ditulis terpisah di proposal."
+      },
+      {
+        "q": "Apakah desainnya bisa direvisi?",
+        "a": "Bisa. Jumlah putaran revisinya ditulis di proposal, jadi Anda tahu sejak awal."
+      },
+      {
+        "q": "Bagaimana sistem pembayarannya?",
+        "a": "Dibayar bertahap sesuai kemajuan proyek. Pembagian tahap dan jumlahnya ditulis di proposal sebelum pengerjaan dimulai. Bisa lewat transfer bank, e-wallet, atau virtual account."
+      },
+      {
+        "q": "Bagaimana dengan pemeliharaan setelah rilis?",
+        "a": "Ada. Paket pemeliharaan mencakup pembaruan rutin, backup, dan bantuan teknis. Cakupan, masa dukungan, dan biayanya ditulis di perjanjian kerja."
+      }
+    ],
+    "related": [
+      "portal-informasi-satgas-ppk-universitas-dian-nuswantoro",
+      "website-layanan-digital-masyarakat",
+      "saga-seragam"
+    ],
+    "articles": [
+      "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+      "technical-debt-mengapa-website-murah-bisa-menjadi-mahal-di-kemudian-hari",
+      "website-tanpa-dokumentasi-teknis-risiko-yang-baru-terasa-saat-developer-berganti"
+    ]
+  }
+]

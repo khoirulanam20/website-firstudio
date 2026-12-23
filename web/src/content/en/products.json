@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "daycareai",
+    "title": "DaycareAI",
+    "text": "One platform for admins, teachers, and parents in preschools and daycares.",
+    "menuText": "A platform for admins, teachers, and parents in preschools and daycares.",
+    "url": "https://daycare.ai.id",
+    "domain": "daycare.ai.id",
+    "image": "/images/products/daycareai.png"
+  },
+  {
+    "slug": "rekamin",
+    "title": "Rekamin",
+    "text": "You talk, Rekamin writes it down: tidy notes, summaries, and follow-ups.",
+    "menuText": "You talk, Rekamin turns it into notes and summaries.",
+    "url": "https://rekamin.com",
+    "domain": "rekamin.com",
+    "image": "/images/products/rekamin.png"
+  }
+]

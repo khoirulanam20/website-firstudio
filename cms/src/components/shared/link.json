@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_shared_links",
+  "info": {
+    "displayName": "Tautan",
+    "icon": "link"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "label": {
+        "edit": {
+          "label": "Teks tombol"
+        },
+        "list": {
+          "label": "Teks tombol"
+        }
+      },
+      "url": {
+        "edit": {
+          "label": "Alamat lengkap",
+          "description": "Diawali https://"
+        },
+        "list": {
+          "label": "Alamat lengkap"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "regex": "^https://\\S+$",
+      "required": true
+    }
+  }
+}

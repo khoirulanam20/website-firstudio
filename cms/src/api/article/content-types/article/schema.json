@@ -1,0 +1,299 @@
+{
+  "kind": "collectionType",
+  "collectionName": "articles",
+  "info": {
+    "singularName": "article",
+    "pluralName": "articles",
+    "displayName": "Artikel"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul"
+        },
+        "list": {
+          "label": "Judul"
+        }
+      },
+      "slug": {
+        "edit": {
+          "label": "Alamat (slug)",
+          "description": "Bagian akhir alamat halaman. Kalau diganti setelah terbit, tambahkan alamat lamanya di Pengalihan Alamat."
+        },
+        "list": {
+          "label": "Alamat (slug)"
+        }
+      },
+      "excerpt": {
+        "edit": {
+          "label": "Ringkasan",
+          "description": "Satu atau dua kalimat. Tampil kalau artikel ini jadi artikel pilihan."
+        },
+        "list": {
+          "label": "Ringkasan"
+        }
+      },
+      "body": {
+        "edit": {
+          "label": "Isi",
+          "description": "Pakai Judul 2 (##) untuk tiap bagian; daftar isi dibuat dari situ. Versi Inggris boleh kosong, halamannya memakai isi Indonesia."
+        },
+        "list": {
+          "label": "Isi"
+        }
+      },
+      "image": {
+        "edit": {
+          "label": "Gambar utama",
+          "description": "Mendatar, minimal lebar 1200 piksel."
+        },
+        "list": {
+          "label": "Gambar utama"
+        }
+      },
+      "imageAlt": {
+        "edit": {
+          "label": "Keterangan gambar",
+          "description": "Untuk pembaca layar dan Google."
+        },
+        "list": {
+          "label": "Keterangan gambar"
+        }
+      },
+      "category": {
+        "edit": {
+          "label": "Kategori"
+        },
+        "list": {
+          "label": "Kategori"
+        }
+      },
+      "author": {
+        "edit": {
+          "label": "Penulis",
+          "description": "Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Penulis"
+        }
+      },
+      "date": {
+        "edit": {
+          "label": "Tanggal terbit"
+        },
+        "list": {
+          "label": "Tanggal terbit"
+        }
+      },
+      "updated": {
+        "edit": {
+          "label": "Tanggal diperbarui",
+          "description": "Isi hanya kalau isinya diperbarui setelah terbit."
+        },
+        "list": {
+          "label": "Tanggal diperbarui"
+        }
+      },
+      "featured": {
+        "edit": {
+          "label": "Artikel pilihan",
+          "description": "Tampil paling atas di halaman Blog dan Beranda."
+        },
+        "list": {
+          "label": "Artikel pilihan"
+        }
+      },
+      "solution": {
+        "edit": {
+          "label": "Layanan terkait",
+          "description": "Untuk ajakan di samping artikel. Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Layanan terkait"
+        }
+      },
+      "serviceItem": {
+        "edit": {
+          "label": "Sub-layanan terkait",
+          "description": "Kalau diisi, dipakai menggantikan Layanan terkait. Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Sub-layanan terkait"
+        }
+      },
+      "metaTitle": {
+        "edit": {
+          "label": "Judul di Google",
+          "description": "Paling baik di bawah 60 karakter, dengan kata kunci di depan."
+        },
+        "list": {
+          "label": "Judul di Google"
+        }
+      },
+      "metaText": {
+        "edit": {
+          "label": "Deskripsi di Google",
+          "description": "120 sampai 155 karakter."
+        },
+        "list": {
+          "label": "Deskripsi di Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "excerpt": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "body": {
+      "type": "richtext",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "imageAlt": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "ai",
+        "tren-teknologi",
+        "website"
+      ],
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "author": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::author.author",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "date": {
+      "type": "date",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "updated": {
+      "type": "date",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "solution": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::solution.solution",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "serviceItem": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::service-item.service-item",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 80,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "metaText": {
+      "type": "text",
+      "maxLength": 200,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

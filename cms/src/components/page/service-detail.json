@@ -1,0 +1,152 @@
+{
+  "collectionName": "components_page_service_details",
+  "info": {
+    "displayName": "Halaman detail layanan",
+    "icon": "layout"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "problems": {
+        "edit": {
+          "label": "Judul masalah"
+        },
+        "list": {
+          "label": "Judul masalah"
+        }
+      },
+      "build": {
+        "edit": {
+          "label": "Judul yang kami bangun",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul yang kami bangun"
+        }
+      },
+      "buildText": {
+        "edit": {
+          "label": "Teks yang kami bangun"
+        },
+        "list": {
+          "label": "Teks yang kami bangun"
+        }
+      },
+      "includes": {
+        "edit": {
+          "label": "Judul yang termasuk",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul yang termasuk"
+        }
+      },
+      "includesText": {
+        "edit": {
+          "label": "Teks yang termasuk"
+        },
+        "list": {
+          "label": "Teks yang termasuk"
+        }
+      },
+      "processLink": {
+        "edit": {
+          "label": "Tautan ke langkah kerja"
+        },
+        "list": {
+          "label": "Tautan ke langkah kerja"
+        }
+      },
+      "processTitle": {
+        "edit": {
+          "label": "Judul langkah kerja",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul langkah kerja"
+        }
+      },
+      "processText": {
+        "edit": {
+          "label": "Teks langkah kerja"
+        },
+        "list": {
+          "label": "Teks langkah kerja"
+        }
+      },
+      "process": {
+        "edit": {
+          "label": "Langkah kerja"
+        },
+        "list": {
+          "label": "Langkah kerja"
+        }
+      },
+      "related": {
+        "edit": {
+          "label": "Judul studi kasus terkait"
+        },
+        "list": {
+          "label": "Judul studi kasus terkait"
+        }
+      },
+      "faq": {
+        "edit": {
+          "label": "Judul tanya jawab",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul tanya jawab"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "problems": {
+      "type": "string",
+      "required": true
+    },
+    "build": {
+      "type": "text",
+      "required": true
+    },
+    "buildText": {
+      "type": "text",
+      "required": true
+    },
+    "includes": {
+      "type": "text",
+      "required": true
+    },
+    "includesText": {
+      "type": "text",
+      "required": true
+    },
+    "processLink": {
+      "type": "string",
+      "required": true
+    },
+    "processTitle": {
+      "type": "text",
+      "required": true
+    },
+    "processText": {
+      "type": "text",
+      "required": true
+    },
+    "process": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true,
+      "required": true
+    },
+    "related": {
+      "type": "string",
+      "required": true
+    },
+    "faq": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_shared_photos",
+  "info": {
+    "displayName": "Foto",
+    "icon": "picture"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "image": {
+        "edit": {
+          "label": "Gambar"
+        },
+        "list": {
+          "label": "Gambar"
+        }
+      },
+      "alt": {
+        "edit": {
+          "label": "Keterangan gambar",
+          "description": "Untuk pembaca layar dan Google."
+        },
+        "list": {
+          "label": "Keterangan gambar"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "alt": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

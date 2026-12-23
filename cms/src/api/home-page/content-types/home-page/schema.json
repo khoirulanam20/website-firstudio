@@ -1,0 +1,145 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_pages",
+  "info": {
+    "singularName": "home-page",
+    "pluralName": "home-pages",
+    "displayName": "Halaman Beranda"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul besar"
+        },
+        "list": {
+          "label": "Judul besar"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "solutions": {
+        "edit": {
+          "label": "Judul bagian layanan",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul bagian layanan"
+        }
+      },
+      "cases": {
+        "edit": {
+          "label": "Judul bagian proyek"
+        },
+        "list": {
+          "label": "Judul bagian proyek"
+        }
+      },
+      "clients": {
+        "edit": {
+          "label": "Judul bagian klien"
+        },
+        "list": {
+          "label": "Judul bagian klien"
+        }
+      },
+      "blog": {
+        "edit": {
+          "label": "Judul bagian blog"
+        },
+        "list": {
+          "label": "Judul bagian blog"
+        }
+      },
+      "seo": {
+        "edit": {
+          "label": "Google"
+        },
+        "list": {
+          "label": "Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "solutions": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "cases": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "clients": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "blog": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

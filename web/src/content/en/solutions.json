@@ -1,0 +1,786 @@
+[
+  {
+    "slug": "ai-integration",
+    "icon": "ai",
+    "title": "AI Integration",
+    "metaTitle": "AI Integration, Chatbots & Business AI Agents",
+    "metaText": "AI integration for companies: WhatsApp and website chatbots, AI agents, and knowledge bases that answer from your own data. Free consultation.",
+    "summary": "Chatbots, AI agents, and knowledge bases that answer from your company's documents and data. A good fit for 24-hour customer service, internal document search, and automated reports.",
+    "short": "Chatbots, AI agents, and knowledge bases that answer from your company's documents and data.",
+    "heroTitle": "AI connected to your company's\ndata and systems",
+    "heroText": "AI integration for companies: chatbots, AI agents, and knowledge bases that answer from your own documents and data.",
+    "problems": [
+      {
+        "icon": "chat",
+        "title": "The same questions, answered again and again",
+        "text": "Customer service teams spend time answering the same things every day, including outside working hours."
+      },
+      {
+        "icon": "doc",
+        "title": "Documents exist but are hard to find",
+        "text": "SOPs, contracts, and reports are spread across many folders. Finding one answer can take a long time."
+      },
+      {
+        "icon": "chart",
+        "title": "Reports are compiled by hand",
+        "text": "Data is pulled from several systems, then cleaned up in Excel every week before management can read it."
+      }
+    ],
+    "items": [
+      {
+        "slug": "chatbot-layanan-pelanggan",
+        "title": "Customer Service Chatbot",
+        "short": "Answers customers on WhatsApp and the web 24 hours a day.",
+        "text": "Answers customers on WhatsApp and your website 24 hours a day, using your product data and policies.",
+        "page": {
+          "metaTitle": "WhatsApp & Website Chatbot Development",
+          "metaText": "AI chatbots for WhatsApp and websites that answer customers around the clock from your product data and policies. The first consultation is free.",
+          "heroTitle": "Chatbots for\nWhatsApp and your website",
+          "heroText": "AI chatbots that answer customers 24 hours a day from your product data and policies, with the source of each answer.",
+          "problems": [
+            {
+              "icon": "chat",
+              "title": "Messages after hours go unanswered",
+              "text": "Prospects ask at night and get a reply the next day, when their interest has passed."
+            },
+            {
+              "icon": "doc",
+              "title": "Every admin answers differently",
+              "text": "Terms, warranties, and policies are explained in different versions because there is no single reference."
+            },
+            {
+              "icon": "chart",
+              "title": "Admins are swamped at busy times",
+              "text": "Simple questions pile up alongside complaints that should come first."
+            }
+          ],
+          "includes": [
+            {
+              "title": "WhatsApp and website",
+              "text": "The same assistant answers in both places, as in Chatbot CS 24/7, which we built to serve potential clients at any time."
+            },
+            {
+              "title": "Answers from your own data",
+              "text": "The chatbot reads the product documents, policies, and question lists you allow."
+            },
+            {
+              "title": "Sources for each answer",
+              "text": "Answers come with the document they are based on, so your team can check and correct the content."
+            },
+            {
+              "title": "Limits on what it can do",
+              "text": "Risky actions, such as changing an order, can be set to wait for human approval."
+            },
+            {
+              "title": "Connected to your systems",
+              "text": "Through an API, the chatbot can connect to systems you already run, for example to check stock or orders."
+            },
+            {
+              "title": "Testing and training",
+              "text": "We test the chatbot with your team using the questions you usually get, then train the team to manage it."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "How is this different from WhatsApp auto-replies?",
+              "a": "Auto-replies send the same text in set situations. An AI chatbot understands questions phrased in different ways, then builds an answer from your documents."
+            },
+            {
+              "q": "What if the chatbot gets an answer wrong?",
+              "a": "That risk remains, so we include the source of each answer, test with your team, and limit what the chatbot may do without human approval."
+            },
+            {
+              "q": "Is our company data safe?",
+              "a": "Your data stays in your systems. The chatbot only reads the data you allow."
+            },
+            {
+              "q": "What do we need to prepare?",
+              "a": "The questions you often get, product information, and current policies. If the documents are not tidy yet, we map them first in the audit stage."
+            },
+            {
+              "q": "When do we need an AI agent instead of a chatbot?",
+              "a": "A chatbot answers questions. An AI agent carries out tasks, such as checking order data or creating reports. We only suggest one when the process needs it."
+            },
+            {
+              "q": "How long does a chatbot take?",
+              "a": "It depends on how many documents and systems are connected. The schedule is written in the Proposal & Roadmap stage, so you know it before work begins."
+            },
+            {
+              "q": "Do we have to replace our current systems?",
+              "a": "No. We map the systems and data you already use, then connect the chatbot to them where it helps."
+            }
+          ],
+          "related": [
+            "chatbot-cs-247"
+          ],
+          "articles": [
+            "ai-chatbot",
+            "ai-agent-untuk-bisnis-apa-bedanya-dengan-chatbot-ai-biasa",
+            "agentic-ai-2026-tren-teknologi-yang-bikin-bisnis-bisa-kerja-sendiri-bukan-sekadar-chatbot"
+          ]
+        }
+      },
+      {
+        "slug": "ai-agent",
+        "title": "AI Agent",
+        "short": "Handles repetitive tasks in your internal systems.",
+        "text": "Handles repetitive tasks: checking stock, creating tickets, or entering data into internal systems."
+      },
+      {
+        "slug": "knowledge-base-perusahaan",
+        "title": "Company Knowledge Base",
+        "short": "Answers from company documents, with their sources.",
+        "text": "Employees ask in everyday language and get answers along with the source documents."
+      },
+      {
+        "slug": "rekap-laporan-otomatis",
+        "title": "Automated Report Summaries",
+        "short": "Report summaries sent on schedule.",
+        "text": "Sales, operations, or finance summaries sent on schedule, with no manual compiling."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is our company data safe?",
+        "a": "Your data stays in your systems. The AI only reads the data you allow, and access follows each user's permissions."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "It depends on the scope. The schedule is written in the Proposal & Roadmap stage, so you know it before work begins."
+      },
+      {
+        "q": "Do we have to replace our existing systems?",
+        "a": "Not necessarily. We map the systems you already run, then connect the solution to those systems and data."
+      },
+      {
+        "q": "What if the AI gives a wrong answer?",
+        "a": "Answers come with their source documents, so your team can check them. Risky actions can be set to wait for human approval."
+      },
+      {
+        "q": "Can the consultation be done online?",
+        "a": "Yes, on Zoom or Google Meet. We can also come to your office."
+      },
+      {
+        "q": "Do you provide support after the system goes live?",
+        "a": "Yes. The handover includes training for your team. The scope of maintenance after that is written in the work agreement."
+      }
+    ],
+    "related": [
+      "chatbot-cs-247",
+      "aplikasi-pos-manajemen-inventaris-bengkel",
+      "website-kelola-dapur"
+    ],
+    "articles": [
+      "ai-agent-untuk-bisnis-apa-bedanya-dengan-chatbot-ai-biasa",
+      "agentic-ai-2026-tren-teknologi-yang-bikin-bisnis-bisa-kerja-sendiri-bukan-sekadar-chatbot",
+      "10-tren-teknologi-2027-versi-gartner-mana-yang-perlu-diperhatikan-pemilik-bisnis"
+    ]
+  },
+  {
+    "slug": "sistem-berbasis-web",
+    "icon": "web",
+    "title": "Web-Based Systems",
+    "metaTitle": "Custom Web-Based Information Systems",
+    "metaText": "Custom web-based information systems: dashboards, CRM, ERP, and point of sale built around your workflow. Usually completed in 4 to 12 weeks.",
+    "summary": "Dashboards, CRM, POS, and internal systems that follow the way you work. Enter data once and every division can use it.",
+    "short": "Dashboards, CRM, POS, and internal systems that follow the way you work.",
+    "heroTitle": "A web-based system\nfor all your divisions",
+    "heroText": "Custom information systems built around your workflow: dashboards, CRM, ERP, and POS. Enter data once and every division can use it.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "Data is spread across many files",
+        "text": "Every division keeps its own Excel file. The numbers differ, and nobody is sure which one is current."
+      },
+      {
+        "icon": "chart",
+        "title": "Stock and sales do not match",
+        "text": "Sales are recorded in one place and stock in another. The gap only shows up during a stock count."
+      },
+      {
+        "icon": "chat",
+        "title": "Approvals happen over chat",
+        "text": "Requests are sent in private messages, then get buried. Their history is hard to find later."
+      }
+    ],
+    "items": [
+      {
+        "slug": "dashboard-pelaporan",
+        "title": "Dashboards & Reporting",
+        "short": "Key numbers from every division on one screen.",
+        "text": "Key numbers from every division on one screen, taken directly from transaction data."
+      },
+      {
+        "slug": "crm",
+        "title": "CRM",
+        "short": "Customer data and communication history in one place.",
+        "text": "Customer data and communication history in one place, so teammates can pick up where others left off."
+      },
+      {
+        "slug": "pos-inventaris",
+        "title": "POS & Inventory",
+        "short": "Checkout and stock that stay in sync.",
+        "text": "A point of sale and stock that stay in sync. Stock goes down when an item is sold.",
+        "page": {
+          "metaTitle": "Custom POS & Inventory System Development",
+          "metaText": "Custom web-based point of sale connected to stock, stock cards, and sales reports, built around your workflow. Usually completed in 4 to 12 weeks.",
+          "heroTitle": "A point of sale\nconnected to your stock",
+          "heroText": "A web-based point of sale that follows how your business sells. Stock goes down when an item is sold, and reports are built from the transactions.",
+          "problems": [
+            {
+              "icon": "doc",
+              "title": "Receipts are retyped every night",
+              "text": "Sales are written on receipts, then typed again for reports. Typing mistakes are hard to trace."
+            },
+            {
+              "icon": "chart",
+              "title": "Items run out without warning",
+              "text": "Stock is only checked when a customer asks for it, so reordering comes too late."
+            },
+            {
+              "icon": "chat",
+              "title": "Off-the-shelf apps do not fit",
+              "text": "Businesses that sell both services and goods end up recording one of them outside the POS."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Checkout",
+              "text": "Services and goods go into one transaction, as in the system we built for the Aneka Jaya Motor workshop."
+            },
+            {
+              "title": "Stock and alerts",
+              "text": "Stock goes down automatically with each transaction, and the system flags items that are running low."
+            },
+            {
+              "title": "Stock cards and stock counts",
+              "text": "The history of goods in and out is kept, so gaps found during a count can be traced."
+            },
+            {
+              "title": "Approvals",
+              "text": "Requests that need permission go into one approval list instead of getting lost in chats."
+            },
+            {
+              "title": "Sales reports",
+              "text": "Daily, weekly, and monthly summaries come straight from transactions, and the owner can open them at any time."
+            },
+            {
+              "title": "Recipes and ingredients",
+              "text": "For food businesses, ingredient stock, recipes, and orders from several channels can be managed in one place, as in Kelola Dapur."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "How is this different from an off-the-shelf POS app?",
+              "a": "Off-the-shelf apps suit a common sales flow. A custom one makes sense when you have your own rules, such as combining services and goods, or requiring approval for certain requests."
+            },
+            {
+              "q": "What devices do we need?",
+              "a": "The system is web based, so it opens in a browser. If you use a receipt printer or barcode scanner, tell us during the consultation so we can check compatibility."
+            },
+            {
+              "q": "Can our stock data in Excel be moved?",
+              "a": "We cover this from the audit stage. We check what the data looks like first, then write the migration plan in the proposal."
+            },
+            {
+              "q": "How long does a custom POS take?",
+              "a": "A custom web system usually takes 4 to 12 weeks, depending on the number of modules. You see progress along the way in regular demos."
+            },
+            {
+              "q": "Can several roles use it at once?",
+              "a": "Yes. In the workshop system we built, the cashier, the warehouse, and the owner use the same system every day for different needs."
+            },
+            {
+              "q": "Is there training for our staff?",
+              "a": "Yes. We test the system with your team, then hand it over with training. Maintenance after that covers routine updates, backups, and technical support as set out in the work agreement."
+            }
+          ],
+          "related": [
+            "aplikasi-pos-manajemen-inventaris-bengkel",
+            "website-kelola-dapur"
+          ],
+          "articles": [
+            "transformasi-bisnis-mengapa-sistem-stok-otomatis-integrasi-finansial-adalah-kunci-utama",
+            "kapan-perusahaan-harus-beralih-dari-excel-ke-sistem-erp",
+            "sistem-yang-tepat-bantu-kerja-lebih-cepat"
+          ]
+        }
+      },
+      {
+        "slug": "sistem-internal",
+        "title": "Internal Systems",
+        "short": "Approval flows, archives, and company-specific processes.",
+        "text": "Approval flows, archives, and company-specific processes that off-the-shelf apps do not cover."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does a project take?",
+        "a": "A custom web system usually takes 4 to 12 weeks, depending on the number of modules. The exact schedule is written in the proposal."
+      },
+      {
+        "q": "Can our existing data be moved?",
+        "a": "We cover this from the audit stage. We check what your data looks like first, then write the migration plan in the proposal."
+      },
+      {
+        "q": "Can we ask for changes during the project?",
+        "a": "Yes. We build in stages with regular demos, and fixes are handled during testing before release."
+      },
+      {
+        "q": "Do we have to replace our existing systems?",
+        "a": "Not necessarily. We map the systems you already run, then connect the solution to those systems and data."
+      },
+      {
+        "q": "How does payment work?",
+        "a": "In stages, as the project progresses. The stages and amounts are written in the proposal before work begins. You can pay by bank transfer, e-wallet, or virtual account."
+      },
+      {
+        "q": "What about maintenance after release?",
+        "a": "Yes. Maintenance plans cover routine updates, backups, and technical support. The scope, support period, and cost are written in the work agreement."
+      },
+      {
+        "q": "Which technology do you use?",
+        "a": "Laravel, React, and Node.js, chosen to fit the system. It can also connect to other applications through APIs."
+      }
+    ],
+    "related": [
+      "aplikasi-pos-manajemen-inventaris-bengkel",
+      "website-kelola-dapur",
+      "website-crm"
+    ],
+    "articles": [
+      "kapan-perusahaan-harus-beralih-dari-excel-ke-sistem-erp",
+      "mengapa-integrasi-api-bisa-menghemat-pekerjaan-administrasi-perusahaan",
+      "mengapa-sistem-perusahaan-tidak-saling-terhubung-mengenal-digital-silos-dan-dampaknya-bagi-bisnis"
+    ]
+  },
+  {
+    "slug": "mobile-apps",
+    "icon": "mobile",
+    "title": "Mobile Apps",
+    "metaTitle": "Android & iOS Mobile App Development",
+    "metaText": "Android and iOS app development for customers and field teams, connected to your internal systems. We help through release on Google Play and the App Store.",
+    "summary": "Android and iOS apps for customers and field teams, connected directly to your internal systems.",
+    "short": "Android and iOS apps connected directly to your internal systems.",
+    "heroTitle": "Android and iOS apps\nfor your customers and team",
+    "heroText": "Mobile app development connected directly to your internal systems. One app for Android and iOS, with help through to release.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "Field data is recorded twice",
+        "text": "Teams write on paper, then type it again at the office. Reports arrive late."
+      },
+      {
+        "icon": "chat",
+        "title": "Customers have to ask first",
+        "text": "Order status and schedules are only available by contacting an admin."
+      },
+      {
+        "icon": "chart",
+        "title": "The app is separate from office systems",
+        "text": "Data in the app and at the office differ, so someone has to match them by hand."
+      }
+    ],
+    "items": [
+      {
+        "slug": "aplikasi-android",
+        "title": "Android Apps",
+        "short": "For customers and employees on Android.",
+        "text": "For customers and employees on Android, released on Google Play or installed only for your team."
+      },
+      {
+        "slug": "aplikasi-ios",
+        "title": "iOS Apps",
+        "short": "For iPhone and iPad users.",
+        "text": "For iPhone and iPad users, released on the App Store."
+      },
+      {
+        "slug": "aplikasi-tim-lapangan",
+        "title": "Field Team Apps",
+        "short": "Enter data directly from the work site.",
+        "text": "Enter data directly from the work site, and it goes into the same office system."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can one app work on both Android and iOS?",
+        "a": "Yes. We use cross-platform technology (Flutter or React Native), so one codebase serves both."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "It depends on the number of features. A simple app usually takes 6 to 8 weeks, and a larger one can take 16 weeks or more."
+      },
+      {
+        "q": "Who handles the release on Google Play and the App Store?",
+        "a": "We help set up the developer accounts and the submission process. Account fees from Google and Apple are paid separately."
+      },
+      {
+        "q": "How does payment work?",
+        "a": "In stages, as the project progresses. The stages and amounts are written in the proposal before work begins. You can pay by bank transfer, e-wallet, or virtual account."
+      },
+      {
+        "q": "What about maintenance after release?",
+        "a": "Yes. Maintenance plans cover bug fixes, support for new OS versions, and technical support. The scope, support period, and cost are written in the work agreement."
+      }
+    ],
+    "related": [
+      "rekamin"
+    ],
+    "articles": [
+      "vibe-coding-2026-bikin-aplikasi-secepat-kilat-dengan-ai-tapi-sudah-siap-dipakai-bisnis",
+      "mengapa-integrasi-api-bisa-menghemat-pekerjaan-administrasi-perusahaan",
+      "sistem-yang-tepat-bantu-kerja-lebih-cepat"
+    ]
+  },
+  {
+    "slug": "pembuatan-website",
+    "icon": "site",
+    "title": "Website Development",
+    "metaTitle": "Website Development in Semarang, SEO Ready",
+    "metaText": "Website development in Semarang: company profiles, landing pages, and online stores that load fast and are SEO ready. Usually done in 1 to 3 weeks.",
+    "summary": "Company profiles, landing pages, and online stores that load fast, are SEO ready, and are easy for your team to manage.",
+    "short": "Websites that load fast, are ready for SEO, and are easy for your team to manage.",
+    "heroTitle": "Website development\nyour own team can manage",
+    "heroText": "Company profiles, landing pages, and online stores that load fast and are SEO ready. Built by our team in Semarang.",
+    "problems": [
+      {
+        "icon": "doc",
+        "title": "The website content is out of date",
+        "text": "Services and contact details no longer match, because every change has to go through a developer."
+      },
+      {
+        "icon": "chart",
+        "title": "Hard to find on Google",
+        "text": "Potential customers search for your services, but other sites show up instead."
+      },
+      {
+        "icon": "chat",
+        "title": "Visitors arrive, then leave",
+        "text": "Pages load slowly and the next step is unclear, so visitors do not contact you."
+      }
+    ],
+    "items": [
+      {
+        "slug": "company-profile",
+        "title": "Company Profile",
+        "short": "Company information, services, and portfolio.",
+        "text": "Company information, services, and portfolio, with an admin page so you can update it yourself.",
+        "page": {
+          "metaTitle": "Company Profile Website Development",
+          "metaText": "Company profile website development: about, services, portfolio, and contact pages you can update yourself. Usually completed in 1 to 3 weeks.",
+          "heroTitle": "Company profile\nwebsite development",
+          "heroText": "An official site that explains who you are, what you do, and how to reach you. Your team can update it without coding.",
+          "problems": [
+            {
+              "icon": "doc",
+              "title": "Your profile is still a PDF",
+              "text": "Every prospect gets the same file. When services or contacts change, the old file keeps circulating."
+            },
+            {
+              "icon": "chat",
+              "title": "Basic facts need a message first",
+              "text": "Services, location, and how to order are not written in one place, so prospects wait for a reply to simple questions."
+            },
+            {
+              "icon": "chart",
+              "title": "People search your name and find no site",
+              "text": "Prospects who look up your company only find social media accounts, with no official source."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Company information",
+              "text": "Your field, a short history, and the legal details you want to show, arranged to read well on a phone."
+            },
+            {
+              "title": "Service pages",
+              "text": "Each service gets its own explanation, so prospects and search engines understand what you offer."
+            },
+            {
+              "title": "Portfolio or facilities",
+              "text": "A place to show your work, clients, or facilities. On the Gym No Limit website it covers training programs, classes, and events."
+            },
+            {
+              "title": "Contact details that are easy to find",
+              "text": "Address, opening hours, WhatsApp, and a form are within reach from every page."
+            },
+            {
+              "title": "Admin page",
+              "text": "Your team changes text and images on its own, without waiting for a developer."
+            },
+            {
+              "title": "SEO basics",
+              "text": "Titles, descriptions, and a sitemap are prepared from the start so your pages can be found on Google."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "What goes into a company profile website?",
+              "a": "Usually company information, a list of services, a portfolio, and contact details. For Saga Seragam, for example, the site introduces a uniform supplier for government agencies, health facilities, schools, and corporations. We settle the final content with you."
+            },
+            {
+              "q": "What do we need to prepare?",
+              "a": "Your logo, photos, service descriptions, and contact details. The schedule starts once the materials are complete, so having them ready early means an earlier launch."
+            },
+            {
+              "q": "How long does a company profile website take?",
+              "a": "Usually 1 to 3 weeks once the materials are complete. If you need features beyond a company profile, it takes longer and the schedule is written in the proposal."
+            },
+            {
+              "q": "Is one page enough, or do we need several?",
+              "a": "One page is enough if you have few services, like the SAZIME profile that sums up its identity, services, and strengths. With many services, separate pages are easier to read and to find."
+            },
+            {
+              "q": "Should we use WordPress or a custom build?",
+              "a": "For a company profile, WordPress is usually faster and cheaper. We build from scratch with Laravel or React when the site needs a custom flow."
+            },
+            {
+              "q": "Are the domain and hosting included?",
+              "a": "Not yet. We help you choose and set them up, then list the cost separately in the proposal so you know what you pay for each year."
+            }
+          ],
+          "related": [
+            "saga-seragam",
+            "sazime-company-profile",
+            "website-gym-no-limit"
+          ],
+          "articles": [
+            "website-bisnis-di-era-ai-mengapa-website-perlu-disiapkan-agar-bisa-dipahami-mesin-pencari-dan-ai",
+            "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+            "technical-debt-mengapa-website-murah-bisa-menjadi-mahal-di-kemudian-hari"
+          ]
+        }
+      },
+      {
+        "slug": "landing-page",
+        "title": "Landing Page",
+        "short": "One page for one offer.",
+        "text": "One page for one offer, suited to ads and product launches.",
+        "page": {
+          "metaTitle": "Landing Page Development for Ads & Launches",
+          "metaText": "Landing page development for ads, events, and product launches. One offer, one call to action, fast to load. Usually completed in 1 to 3 weeks.",
+          "heroTitle": "Landing pages\nbuilt around one offer",
+          "heroText": "One page with one goal: visitors understand your offer, then contact you or sign up. Suited to ads, events, and product launches.",
+          "problems": [
+            {
+              "icon": "chart",
+              "title": "Ads lead to the home page",
+              "text": "Visitors have to hunt for the offer they clicked on, and some leave before they find it."
+            },
+            {
+              "icon": "chat",
+              "title": "Too many choices on one screen",
+              "text": "Menus, banners, and links compete for attention, so the next step is unclear."
+            },
+            {
+              "icon": "doc",
+              "title": "Promo changes wait for a developer",
+              "text": "Changing a sentence or a button means queueing, while the promotion keeps running."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Message structure",
+              "text": "The offer, benefits, proof, and call to action are laid out in order, starting with what visitors most want to know."
+            },
+            {
+              "title": "One main call to action",
+              "text": "A WhatsApp button, a form, or a sign-up. We choose one with you, then place it where it matters."
+            },
+            {
+              "title": "Works on every screen",
+              "text": "Text, buttons, and forms are checked on phones, tablets, and desktops before the page goes live."
+            },
+            {
+              "title": "Fast to load",
+              "text": "Images and code are kept light so visitors from ads do not wait long."
+            },
+            {
+              "title": "Results you can count",
+              "text": "Button clicks and form submissions can be recorded, so you know how many visitors actually contacted you."
+            },
+            {
+              "title": "Build pages yourself",
+              "text": "If you create new pages often, we can set up a drag-and-drop CMS like the one we built for SAZIME."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "How is a landing page different from a company profile?",
+              "a": "A landing page covers one offer and leads visitors to one action. A company profile introduces the whole company, with several services and pages. The two serve different needs and can be used together."
+            },
+            {
+              "q": "Can it be added to our existing website?",
+              "a": "Yes. The page can use an address on your current domain. We check the system you use first, then write the setup in the proposal."
+            },
+            {
+              "q": "How long does a landing page take?",
+              "a": "Usually 1 to 3 weeks once the text, photos, and offer details are complete. If you have a launch date, tell us in the first consultation."
+            },
+            {
+              "q": "Can we change the content ourselves?",
+              "a": "Yes, through an admin page. For SAZIME, we built a CMS that arranges text, images, contact forms, and buttons by drag-and-drop."
+            },
+            {
+              "q": "Can a landing page appear on Google?",
+              "a": "Yes, because the page is built with SEO basics. But one page covers one topic. To be found for many services, a website with several pages fits better."
+            },
+            {
+              "q": "What should we prepare first?",
+              "a": "A clear offer, product photos or screenshots, and the one action you want visitors to take. If the page is for ads, include the ad text so the page matches what they clicked."
+            }
+          ],
+          "related": [
+            "sazime-company-profile",
+            "cms-landing-sazime"
+          ],
+          "articles": [
+            "geo-generative-engine-optimization-cara-website-muncul-di-jawaban-ai-seperti-chatgpt-dan-gemini",
+            "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+            "website-bisnis-di-era-ai-mengapa-website-perlu-disiapkan-agar-bisa-dipahami-mesin-pencari-dan-ai"
+          ]
+        }
+      },
+      {
+        "slug": "toko-online",
+        "title": "Online Store",
+        "short": "Sell on a website you own.",
+        "text": "Sell on a website you own, with no marketplace admin fees or commission cuts.",
+        "page": {
+          "metaTitle": "Online Store Website Development",
+          "metaText": "Online store development on a website you own: catalog, custom orders, and customer data with no marketplace commission. Free first consultation.",
+          "heroTitle": "An online store\non a website you own",
+          "heroText": "Your catalog, orders, and customer data live on your own website, with no marketplace admin fees or commission cuts.",
+          "problems": [
+            {
+              "icon": "chart",
+              "title": "Margins shrink on every order",
+              "text": "Marketplace admin fees and commissions are cut from your sales, and the platform sets the amount."
+            },
+            {
+              "icon": "doc",
+              "title": "Limited contact with buyers",
+              "text": "Orders come in, but telling past buyers about new products is hard because their data stays on the platform."
+            },
+            {
+              "icon": "chat",
+              "title": "Custom orders are copied from chat",
+              "text": "Sizes, materials, and quantities are copied by hand from conversations, then easily mixed up."
+            }
+          ],
+          "includes": [
+            {
+              "title": "Product catalog",
+              "text": "Your own team manages products, photos, and categories from one admin page."
+            },
+            {
+              "title": "Custom orders",
+              "text": "For goods made to order. At SAZIME Print, the system handles everything from the catalog to custom print orders."
+            },
+            {
+              "title": "The story behind the product",
+              "text": "The Kandangan Local Heritage website documents, promotes, and sells local products in one place."
+            },
+            {
+              "title": "Payment and delivery",
+              "text": "We map how you take payments and ship goods, then write the integrations you need in the proposal."
+            },
+            {
+              "title": "Connected stock",
+              "text": "The store can connect to your point of sale and inventory through an API, so stock is not recorded twice."
+            },
+            {
+              "title": "SEO-ready product pages",
+              "text": "Each product has its own address, title, and description, so people can find it through search."
+            }
+          ],
+          "faqs": [
+            {
+              "q": "Do we have to leave the marketplaces?",
+              "a": "No. Marketplaces can still bring in new buyers, while your website is where customers order from you directly."
+            },
+            {
+              "q": "Is there really no commission?",
+              "a": "There is no sales commission like on a marketplace. The costs that remain are the domain, hosting, and a payment service if you use one."
+            },
+            {
+              "q": "How long does an online store take?",
+              "a": "It depends on the features, and takes longer than a company profile, which is usually 1 to 3 weeks. The schedule is in the proposal before work begins."
+            },
+            {
+              "q": "Can we add products ourselves?",
+              "a": "Yes. Your team adds, edits, and hides products through the admin page without coding. Training is part of the handover."
+            },
+            {
+              "q": "Is it WordPress or a custom build?",
+              "a": "A common buying flow can run on WordPress. If you have special rules, such as prices that follow print size, we build it with Laravel or React."
+            },
+            {
+              "q": "What do we need to prepare?",
+              "a": "A product list with photos, prices, and descriptions, plus how you take payments and ship today. If you have many products, put them in one table so they are easy to check."
+            },
+            {
+              "q": "What about maintenance after launch?",
+              "a": "Maintenance plans cover routine updates, backups, and technical support. The scope, support period, and cost are written in the work agreement."
+            }
+          ],
+          "related": [
+            "sazime-print",
+            "website-kearifan-lokal-kandangan"
+          ],
+          "articles": [
+            "ecommerce-website",
+            "kebijakan-pajak-e-commerce-2026-mencapai-10",
+            "transformasi-bisnis-mengapa-sistem-stok-otomatis-integrasi-finansial-adalah-kunci-utama"
+          ]
+        }
+      },
+      {
+        "slug": "portal-informasi",
+        "title": "Information Portal",
+        "short": "News, documents, and services for the public.",
+        "text": "News, documents, and services for the public, for example for universities and village governments."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is it WordPress or custom built?",
+        "a": "Either works. Company profiles, landing pages, and blogs are faster and cheaper on WordPress. If you need a custom flow, we build it from scratch with Laravel or React."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "Company profiles and landing pages usually take 1 to 3 weeks once the materials are complete. Websites with custom features take longer."
+      },
+      {
+        "q": "Can we update the content ourselves?",
+        "a": "Yes. The website comes with an admin page for changing text and images without coding."
+      },
+      {
+        "q": "Are the domain and hosting included?",
+        "a": "Not yet. We help you choose and set them up. The cost depends on the domain name and your hosting needs, and is listed separately in the proposal."
+      },
+      {
+        "q": "Can the design be revised?",
+        "a": "Yes. The number of revision rounds is written in the proposal, so you know from the start."
+      },
+      {
+        "q": "How does payment work?",
+        "a": "In stages, as the project progresses. The stages and amounts are written in the proposal before work begins. You can pay by bank transfer, e-wallet, or virtual account."
+      },
+      {
+        "q": "What about maintenance after release?",
+        "a": "Yes. Maintenance plans cover routine updates, backups, and technical support. The scope, support period, and cost are written in the work agreement."
+      }
+    ],
+    "related": [
+      "portal-informasi-satgas-ppk-universitas-dian-nuswantoro",
+      "website-layanan-digital-masyarakat",
+      "saga-seragam"
+    ],
+    "articles": [
+      "jasa-pembuatan-website-semarang-7-hal-yang-wajib-dicek-sebelum-memilih-plus-gambaran-biaya-2026",
+      "technical-debt-mengapa-website-murah-bisa-menjadi-mahal-di-kemudian-hari",
+      "website-tanpa-dokumentasi-teknis-risiko-yang-baru-terasa-saat-developer-berganti"
+    ]
+  }
+]

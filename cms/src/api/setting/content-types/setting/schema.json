@@ -1,0 +1,366 @@
+{
+  "kind": "singleType",
+  "collectionName": "settings",
+  "info": {
+    "singularName": "setting",
+    "pluralName": "settings",
+    "displayName": "Pengaturan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "legalName": {
+        "edit": {
+          "label": "Nama badan hukum"
+        },
+        "list": {
+          "label": "Nama badan hukum"
+        }
+      },
+      "phone": {
+        "edit": {
+          "label": "Telepon",
+          "description": "Seperti yang ditampilkan, misalnya 085117494221."
+        },
+        "list": {
+          "label": "Telepon"
+        }
+      },
+      "whatsapp": {
+        "edit": {
+          "label": "Nomor WhatsApp",
+          "description": "Kode negara tanpa tanda plus, misalnya 6285117494221."
+        },
+        "list": {
+          "label": "Nomor WhatsApp"
+        }
+      },
+      "email": {
+        "edit": {
+          "label": "Email"
+        },
+        "list": {
+          "label": "Email"
+        }
+      },
+      "notifyEmails": {
+        "edit": {
+          "label": "Penerima pesan formulir",
+          "description": "Alamat email yang diberi tahu saat ada pesan baru. Pisahkan dengan koma."
+        },
+        "list": {
+          "label": "Penerima pesan formulir"
+        }
+      },
+      "hours": {
+        "edit": {
+          "label": "Jam buka",
+          "description": "Satu baris per jadwal."
+        },
+        "list": {
+          "label": "Jam buka"
+        }
+      },
+      "address": {
+        "edit": {
+          "label": "Alamat"
+        },
+        "list": {
+          "label": "Alamat"
+        }
+      },
+      "openingHours": {
+        "edit": {
+          "label": "Jam buka untuk Google",
+          "description": "Format Mo-Fr 09:00-18:00"
+        },
+        "list": {
+          "label": "Jam buka untuk Google"
+        }
+      },
+      "streetAddress": {
+        "edit": {
+          "label": "Jalan untuk Google",
+          "description": "Jalan, nomor, kelurahan, dan kecamatan."
+        },
+        "list": {
+          "label": "Jalan untuk Google"
+        }
+      },
+      "city": {
+        "edit": {
+          "label": "Kota untuk Google"
+        },
+        "list": {
+          "label": "Kota untuk Google"
+        }
+      },
+      "region": {
+        "edit": {
+          "label": "Provinsi untuk Google"
+        },
+        "list": {
+          "label": "Provinsi untuk Google"
+        }
+      },
+      "postalCode": {
+        "edit": {
+          "label": "Kode pos"
+        },
+        "list": {
+          "label": "Kode pos"
+        }
+      },
+      "mapQuery": {
+        "edit": {
+          "label": "Lokasi peta",
+          "description": "Kata kunci yang dicari di Google Maps."
+        },
+        "list": {
+          "label": "Lokasi peta"
+        }
+      },
+      "social": {
+        "edit": {
+          "label": "Media sosial"
+        },
+        "list": {
+          "label": "Media sosial"
+        }
+      },
+      "shareImage": {
+        "edit": {
+          "label": "Gambar saat dibagikan",
+          "description": "1200 x 630 piksel, untuk halaman yang tidak punya gambar sendiri. Boleh kosong."
+        },
+        "list": {
+          "label": "Gambar saat dibagikan"
+        }
+      },
+      "gtmId": {
+        "edit": {
+          "label": "ID Google Tag Manager",
+          "description": "Format GTM-XXXXXXX. Kosong berarti tidak dipasang."
+        },
+        "list": {
+          "label": "ID Google Tag Manager"
+        }
+      },
+      "pixelId": {
+        "edit": {
+          "label": "ID Meta Pixel",
+          "description": "Hanya angka. Kosong berarti tidak dipasang."
+        },
+        "list": {
+          "label": "ID Meta Pixel"
+        }
+      },
+      "googleVerification": {
+        "edit": {
+          "label": "Kode verifikasi Google",
+          "description": "Isi atribut \"content\" saja."
+        },
+        "list": {
+          "label": "Kode verifikasi Google"
+        }
+      },
+      "bingVerification": {
+        "edit": {
+          "label": "Kode verifikasi Bing",
+          "description": "Isi atribut \"content\" saja."
+        },
+        "list": {
+          "label": "Kode verifikasi Bing"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "legalName": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "phone": {
+      "type": "string",
+      "regex": "^[0-9 +()-]{8,20}$",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "whatsapp": {
+      "type": "string",
+      "regex": "^[1-9][0-9]{8,14}$",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "email": {
+      "type": "email",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "notifyEmails": {
+      "type": "string",
+      "private": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "hours": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "address": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "openingHours": {
+      "type": "string",
+      "regex": "^(Mo|Tu|We|Th|Fr|Sa|Su)(-(Mo|Tu|We|Th|Fr|Sa|Su))? \\d\\d:\\d\\d-\\d\\d:\\d\\d$",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "streetAddress": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "city": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "region": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "postalCode": {
+      "type": "string",
+      "regex": "^\\d{5}$",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "mapQuery": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "social": {
+      "type": "component",
+      "component": "shared.social",
+      "repeatable": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "shareImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "gtmId": {
+      "type": "string",
+      "regex": "^(GTM-[A-Z0-9]+)?$",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "pixelId": {
+      "type": "string",
+      "regex": "^\\d*$",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "googleVerification": {
+      "type": "string",
+      "regex": "^[\\w=-]*$",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "bingVerification": {
+      "type": "string",
+      "regex": "^[\\w=-]*$",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    }
+  }
+}

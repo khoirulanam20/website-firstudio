@@ -1,0 +1,46 @@
+# Menjalankan susunan VPS di komputer sendiri. Dipakai oleh lokal.ps1 bersama docker-compose.yml.
+# Web http://localhost:3000, CMS http://localhost:1337/admin, email http://localhost:8025
+name: firstudio-lokal
+
+services:
+  web:
+    image: firstudio-lokal-web
+    restart: "no"
+    build:
+      args:
+        STRAPI_PUBLIC_URL: http://localhost:1337
+        STRAPI_BUILD_URL: http://host.docker.internal:1337
+      extra_hosts: ["host.docker.internal:host-gateway"]
+    # Satu jaringan dengan cms, supaya http://localhost:1337 berlaku di browser dan di dalam web.
+    network_mode: service:cms
+    ports: !reset []
+    environment:
+      STRAPI_URL: http://localhost:1337
+      STRAPI_PUBLIC_URL: http://localhost:1337
+
+  cms:
+    image: firstudio-lokal-cms
+    restart: "no"
+    ports: !override
+      - "127.0.0.1:1337:1337"
+      - "127.0.0.1:3000:3000"
+    environment:
+      PUBLIC_URL: ""
+      IS_PROXIED: "false"
+      WEB_INTERNAL_URL: http://localhost:3000
+      SMTP_HOST: mail
+      SMTP_PORT: 1025
+      SMTP_FROM: web@localhost.test
+
+  db:
+    restart: "no"
+
+  backup:
+    restart: "no"
+    volumes:
+      - ./backups-lokal:/backups
+
+  # Menangkap semua email, jadi tidak ada yang terkirim ke luar.
+  mail:
+    image: axllent/mailpit
+    ports: ["127.0.0.1:8025:8025"]

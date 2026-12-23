@@ -1,0 +1,169 @@
+{
+  "kind": "collectionType",
+  "collectionName": "products",
+  "info": {
+    "singularName": "product",
+    "pluralName": "products",
+    "displayName": "Produk"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Nama produk"
+        },
+        "list": {
+          "label": "Nama produk"
+        }
+      },
+      "slug": {
+        "edit": {
+          "label": "Alamat (slug)",
+          "description": "Bagian akhir alamat halaman. Kalau diganti setelah terbit, tambahkan alamat lamanya di Pengalihan Alamat."
+        },
+        "list": {
+          "label": "Alamat (slug)"
+        }
+      },
+      "order": {
+        "edit": {
+          "label": "Urutan",
+          "description": "Angka kecil tampil lebih dulu."
+        },
+        "list": {
+          "label": "Urutan"
+        }
+      },
+      "image": {
+        "edit": {
+          "label": "Gambar"
+        },
+        "list": {
+          "label": "Gambar"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks"
+        },
+        "list": {
+          "label": "Teks"
+        }
+      },
+      "menuText": {
+        "edit": {
+          "label": "Teks di menu"
+        },
+        "list": {
+          "label": "Teks di menu"
+        }
+      },
+      "url": {
+        "edit": {
+          "label": "Alamat web",
+          "description": "Diawali https://"
+        },
+        "list": {
+          "label": "Alamat web"
+        }
+      },
+      "domain": {
+        "edit": {
+          "label": "Teks alamat",
+          "description": "Misalnya rekamin.com"
+        },
+        "list": {
+          "label": "Teks alamat"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "menuText": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "url": {
+      "type": "string",
+      "regex": "^https://\\S+$",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "domain": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    }
+  }
+}

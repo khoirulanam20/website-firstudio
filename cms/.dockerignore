@@ -1,0 +1,11 @@
+.env
+.env.*
+.git
+.tmp
+.cache
+.strapi
+dist
+node_modules
+public/uploads/*
+Dockerfile
+*.md

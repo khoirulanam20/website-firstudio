@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "subscribers",
+  "info": {
+    "singularName": "subscriber",
+    "pluralName": "subscribers",
+    "displayName": "Pelanggan Email"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "config": {
+    "metadatas": {
+      "email": {
+        "edit": {
+          "label": "Email"
+        },
+        "list": {
+          "label": "Email"
+        }
+      },
+      "submittedLocale": {
+        "edit": {
+          "label": "Bahasa"
+        },
+        "list": {
+          "label": "Bahasa"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "email": {
+      "type": "email",
+      "unique": true,
+      "required": true
+    },
+    "submittedLocale": {
+      "type": "enumeration",
+      "enum": [
+        "id",
+        "en"
+      ]
+    }
+  }
+}

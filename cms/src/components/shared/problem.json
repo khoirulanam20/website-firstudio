@@ -1,0 +1,59 @@
+{
+  "collectionName": "components_shared_problems",
+  "info": {
+    "displayName": "Masalah",
+    "icon": "information"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "icon": {
+        "edit": {
+          "label": "Ikon"
+        },
+        "list": {
+          "label": "Ikon"
+        }
+      },
+      "title": {
+        "edit": {
+          "label": "Judul"
+        },
+        "list": {
+          "label": "Judul"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks"
+        },
+        "list": {
+          "label": "Teks"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "ai",
+        "web",
+        "mobile",
+        "site",
+        "chat",
+        "doc",
+        "chart"
+      ],
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

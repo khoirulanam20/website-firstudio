@@ -1,0 +1,129 @@
+{
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "text": "Data apa yang kami kumpulkan lewat situs ini, untuk apa, dan pilihan yang Anda miliki.",
+    "updated": "Terakhir diperbarui: 22 Desember 2026",
+    "intro": "Kebijakan ini berlaku untuk situs firstudio.id. Firstudio beroperasi di bawah CV Protika Komputindo, yang bertanggung jawab atas data pribadi yang Anda kirim lewat situs ini.",
+    "sections": [
+      {
+        "title": "1. Data yang kami kumpulkan",
+        "body": [
+          [
+            {
+              "title": "Data formulir kontak",
+              "text": "Nama, perusahaan, email, nomor telepon, layanan yang dibutuhkan, dan isi pesan Anda."
+            },
+            {
+              "title": "Email langganan",
+              "text": "Alamat email yang Anda masukkan untuk menerima kabar dari kami."
+            },
+            {
+              "title": "Data teknis",
+              "text": "Alamat IP, jenis browser, dan halaman yang dibuka."
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. Untuk apa data dipakai",
+        "body": [
+          "Kami memakai data Anda untuk membalas pesan, menyiapkan konsultasi dan penawaran, serta mengirim kabar jika Anda berlangganan. Data teknis dipakai untuk menjaga keamanan dan memperbaiki situs."
+        ]
+      },
+      {
+        "title": "3. Layanan pihak ketiga",
+        "body": [
+          "Kami tidak menjual data pribadi Anda. Beberapa fitur memakai layanan pihak ketiga yang memiliki kebijakan privasi sendiri.",
+          [
+            {
+              "title": "WhatsApp",
+              "text": "Saat Anda memilih menghubungi kami lewat WhatsApp."
+            },
+            {
+              "title": "Google Maps",
+              "text": "Saat Anda memilih menampilkan peta kantor."
+            },
+            {
+              "title": "Meta Pixel",
+              "text": "Untuk mengukur iklan, hanya jika Anda menyetujui cookie pemasaran."
+            }
+          ]
+        ]
+      },
+      {
+        "title": "4. Penyimpanan dan keamanan",
+        "body": [
+          "Data disimpan selama masih diperlukan untuk tujuan di atas atau selama diwajibkan hukum. Hanya anggota tim yang membutuhkannya yang boleh membuka data tersebut."
+        ]
+      },
+      {
+        "title": "5. Hak Anda",
+        "body": [
+          "Sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi, Anda dapat meminta salinan data, memperbaikinya, menghapusnya, atau menarik persetujuan yang sudah diberikan."
+        ]
+      },
+      {
+        "title": "6. Perubahan kebijakan",
+        "body": [
+          "Jika kebijakan ini berubah, versi terbaru dan tanggalnya kami tampilkan di halaman ini."
+        ]
+      },
+      {
+        "title": "7. Hubungi kami",
+        "body": [
+          "Kirim permintaan ke admin@firstudio.id atau WhatsApp 085117494221. Kami membalas di jam operasional, Senin sampai Jumat, 09.00 sampai 18.00 WIB."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Syarat Layanan",
+    "text": "Ketentuan memakai situs firstudio.id dan mengajukan konsultasi kepada kami.",
+    "updated": "Terakhir diperbarui: 22 Desember 2026",
+    "intro": "Dengan memakai situs ini, Anda menyetujui ketentuan berikut. Situs dikelola oleh Firstudio, yang beroperasi di bawah CV Protika Komputindo.",
+    "sections": [
+      {
+        "title": "1. Penggunaan situs",
+        "body": [
+          "Anda boleh membuka dan membagikan halaman situs ini. Anda tidak boleh mengganggu kerja situs, mencoba masuk ke sistem tanpa izin, atau mengirim data orang lain tanpa persetujuannya."
+        ]
+      },
+      {
+        "title": "2. Konsultasi dan penawaran",
+        "body": [
+          "Konsultasi awal gratis dan tidak mengikat. Informasi di situs ini bukan penawaran resmi. Lingkup kerja, biaya, dan jadwal proyek diatur dalam perjanjian tertulis yang terpisah."
+        ]
+      },
+      {
+        "title": "3. Hak kekayaan intelektual",
+        "body": [
+          "Teks, desain, dan logo Firstudio di situs ini milik kami. Nama, logo, dan tampilan produk klien tetap milik pemiliknya masing-masing."
+        ]
+      },
+      {
+        "title": "4. Tautan ke situs lain",
+        "body": [
+          "Situs ini memuat tautan ke situs lain, termasuk produk kami DaycareAI dan Rekamin. Setiap situs memiliki ketentuannya sendiri."
+        ]
+      },
+      {
+        "title": "5. Batas tanggung jawab",
+        "body": [
+          "Artikel di blog bersifat informasi umum. Mintalah saran yang sesuai dengan kondisi perusahaan Anda sebelum mengambil keputusan berdasarkan artikel tersebut."
+        ]
+      },
+      {
+        "title": "6. Hukum yang berlaku",
+        "body": [
+          "Ketentuan ini tunduk pada hukum Republik Indonesia."
+        ]
+      },
+      {
+        "title": "7. Perubahan dan kontak",
+        "body": [
+          "Versi terbaru ketentuan ini selalu ada di halaman ini. Untuk pertanyaan, hubungi admin@firstudio.id atau WhatsApp 085117494221."
+        ]
+      }
+    ]
+  }
+}

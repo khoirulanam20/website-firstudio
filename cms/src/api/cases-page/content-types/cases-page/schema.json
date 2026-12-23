@@ -1,0 +1,78 @@
+{
+  "kind": "singleType",
+  "collectionName": "cases_pages",
+  "info": {
+    "singularName": "cases-page",
+    "pluralName": "cases-pages",
+    "displayName": "Halaman Studi Kasus"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul halaman",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul halaman"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul",
+          "description": "Tulis {count} untuk jumlah proyek."
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "seo": {
+        "edit": {
+          "label": "Google"
+        },
+        "list": {
+          "label": "Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "Halaman Tentang"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul halaman",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul halaman"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "storyTitle": {
+        "edit": {
+          "label": "Judul cerita"
+        },
+        "list": {
+          "label": "Judul cerita"
+        }
+      },
+      "story": {
+        "edit": {
+          "label": "Isi cerita",
+          "description": "Pisahkan paragraf dengan satu baris kosong."
+        },
+        "list": {
+          "label": "Isi cerita"
+        }
+      },
+      "photo": {
+        "edit": {
+          "label": "Gambar"
+        },
+        "list": {
+          "label": "Gambar"
+        }
+      },
+      "storyImage": {
+        "edit": {
+          "label": "Keterangan gambar"
+        },
+        "list": {
+          "label": "Keterangan gambar"
+        }
+      },
+      "howTitle": {
+        "edit": {
+          "label": "Judul cara kerja",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul cara kerja"
+        }
+      },
+      "how": {
+        "edit": {
+          "label": "Cara kerja",
+          "description": "Tampilan paling rapi dengan tiga langkah."
+        },
+        "list": {
+          "label": "Cara kerja"
+        }
+      },
+      "valuesTitle": {
+        "edit": {
+          "label": "Judul nilai"
+        },
+        "list": {
+          "label": "Judul nilai"
+        }
+      },
+      "values": {
+        "edit": {
+          "label": "Nilai"
+        },
+        "list": {
+          "label": "Nilai"
+        }
+      },
+      "seo": {
+        "edit": {
+          "label": "Google"
+        },
+        "list": {
+          "label": "Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "storyTitle": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "story": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "storyImage": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "howTitle": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "how": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "valuesTitle": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "values": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

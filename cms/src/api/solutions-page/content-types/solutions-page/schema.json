@@ -1,0 +1,97 @@
+{
+  "kind": "singleType",
+  "collectionName": "solutions_pages",
+  "info": {
+    "singularName": "solutions-page",
+    "pluralName": "solutions-pages",
+    "displayName": "Halaman Solusi"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Judul halaman",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul halaman"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "detail": {
+        "edit": {
+          "label": "Judul di halaman detail layanan",
+          "description": "Dipakai di semua halaman layanan."
+        },
+        "list": {
+          "label": "Judul di halaman detail layanan"
+        }
+      },
+      "seo": {
+        "edit": {
+          "label": "Google"
+        },
+        "list": {
+          "label": "Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "detail": {
+      "type": "component",
+      "component": "page.service-detail",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

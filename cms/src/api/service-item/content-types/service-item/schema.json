@@ -1,0 +1,333 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_items",
+  "info": {
+    "singularName": "service-item",
+    "pluralName": "service-items",
+    "displayName": "Sub-layanan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "config": {
+    "metadatas": {
+      "title": {
+        "edit": {
+          "label": "Nama sub-layanan"
+        },
+        "list": {
+          "label": "Nama sub-layanan"
+        }
+      },
+      "slug": {
+        "edit": {
+          "label": "Alamat (slug)",
+          "description": "Bagian akhir alamat halaman. Kalau diganti setelah terbit, tambahkan alamat lamanya di Pengalihan Alamat."
+        },
+        "list": {
+          "label": "Alamat (slug)"
+        }
+      },
+      "parent": {
+        "edit": {
+          "label": "Layanan induk",
+          "description": "Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Layanan induk"
+        }
+      },
+      "order": {
+        "edit": {
+          "label": "Urutan",
+          "description": "Angka kecil tampil lebih dulu."
+        },
+        "list": {
+          "label": "Urutan"
+        }
+      },
+      "short": {
+        "edit": {
+          "label": "Teks pendek",
+          "description": "Tampil di halaman Solusi."
+        },
+        "list": {
+          "label": "Teks pendek"
+        }
+      },
+      "text": {
+        "edit": {
+          "label": "Teks",
+          "description": "Tampil di halaman layanan induk."
+        },
+        "list": {
+          "label": "Teks"
+        }
+      },
+      "hasPage": {
+        "edit": {
+          "label": "Punya halaman sendiri",
+          "description": "Kalau aktif, semua isian di bawah ini harus lengkap di kedua bahasa."
+        },
+        "list": {
+          "label": "Punya halaman sendiri"
+        }
+      },
+      "heroTitle": {
+        "edit": {
+          "label": "Judul besar",
+          "description": "Tekan Enter untuk menentukan pemotongan baris."
+        },
+        "list": {
+          "label": "Judul besar"
+        }
+      },
+      "heroText": {
+        "edit": {
+          "label": "Teks di bawah judul"
+        },
+        "list": {
+          "label": "Teks di bawah judul"
+        }
+      },
+      "problems": {
+        "edit": {
+          "label": "Masalah yang diselesaikan",
+          "description": "Tampilan paling rapi dengan tiga masalah."
+        },
+        "list": {
+          "label": "Masalah yang diselesaikan"
+        }
+      },
+      "faqs": {
+        "edit": {
+          "label": "Tanya jawab"
+        },
+        "list": {
+          "label": "Tanya jawab"
+        }
+      },
+      "related": {
+        "edit": {
+          "label": "Studi kasus terkait",
+          "description": "Satu sampai tiga proyek. Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Studi kasus terkait"
+        }
+      },
+      "articles": {
+        "edit": {
+          "label": "Artikel terkait",
+          "description": "Paling banyak tiga. Cukup diisi di versi Indonesia. Versi Inggris mengikutinya."
+        },
+        "list": {
+          "label": "Artikel terkait"
+        }
+      },
+      "includes": {
+        "edit": {
+          "label": "Yang termasuk"
+        },
+        "list": {
+          "label": "Yang termasuk"
+        }
+      },
+      "shareImage": {
+        "edit": {
+          "label": "Gambar saat dibagikan",
+          "description": "1200 x 630 piksel. Boleh kosong."
+        },
+        "list": {
+          "label": "Gambar saat dibagikan"
+        }
+      },
+      "metaTitle": {
+        "edit": {
+          "label": "Judul di Google",
+          "description": "Paling baik di bawah 60 karakter, dengan kata kunci di depan."
+        },
+        "list": {
+          "label": "Judul di Google"
+        }
+      },
+      "metaText": {
+        "edit": {
+          "label": "Deskripsi di Google",
+          "description": "120 sampai 155 karakter."
+        },
+        "list": {
+          "label": "Deskripsi di Google"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "parent": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::solution.solution",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "order": {
+      "type": "integer",
+      "default": 0,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "short": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "text": {
+      "type": "text",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "hasPage": {
+      "type": "boolean",
+      "default": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "heroTitle": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "heroText": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "problems": {
+      "type": "component",
+      "component": "shared.problem",
+      "repeatable": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "faqs": {
+      "type": "component",
+      "component": "shared.faq",
+      "repeatable": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "related": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::project.project",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "includes": {
+      "type": "component",
+      "component": "shared.feature",
+      "repeatable": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "shareImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 80,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "metaText": {
+      "type": "text",
+      "maxLength": 200,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,289 @@
+[
+  {
+    "slug": "portal-informasi-satgas-ppk-universitas-dian-nuswantoro",
+    "cover": "/images/projects/1793940829.webp",
+    "category": "website",
+    "title": "Universitas Dian Nuswantoro PPK Task Force Information Portal",
+    "summary": "An information and reporting portal for the campus task force.",
+    "description": "The official information and service portal of the Violence Prevention and Response Task Force (Satgas PPK) at Universitas Dian Nuswantoro. It holds educational material, task force news, and a reporting feature for the campus community.",
+    "metaText": "The official Satgas PPK portal at Universitas Dian Nuswantoro: educational material, task force news, and a reporting feature for the campus."
+  },
+  {
+    "slug": "aplikasi-pos-manajemen-inventaris-bengkel",
+    "cover": "/images/projects/1793940588.webp",
+    "category": "system",
+    "title": "Workshop POS & Inventory Management App",
+    "summary": "Checkout, stock, and sales reports in one system.",
+    "description": "A web-based checkout and inventory system for daily workshop operations: sales, spare parts stock, and a real-time business summary.",
+    "client": "Aneka Jaya Motor",
+    "industry": "Automotive, workshop",
+    "year": "2026",
+    "challenge": "Aneka Jaya Motor sells both repair services and spare parts. Sales, stock, and stock movements need to be tracked every day, so they needed one place to record everything.",
+    "solution": "We built a web-based checkout and inventory system. The dashboard shows today's sales, transaction count, items sold, and low stock. Requests that need permission go to an approval list.",
+    "result": "The owner tracks sales and stock from one dashboard. Transaction history, stock cards, and stock counts are kept in the same system.",
+    "featuresText": "Used by cashiers, the warehouse, and the owner every day.",
+    "features": [
+      {
+        "title": "Checkout (POS)",
+        "text": "Records services and spare parts in a single transaction."
+      },
+      {
+        "title": "Spare parts stock",
+        "text": "Stock goes down automatically with each sale, with a warning when it runs low."
+      },
+      {
+        "title": "Sales reports",
+        "text": "Daily, weekly, and monthly summaries with no copying from receipts."
+      },
+      {
+        "title": "Business summary",
+        "text": "One page to see current sales and stock."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/pos-dashboard.png",
+        "alt": "POS dashboard with a sales summary, a seven-day trend, and an approval list"
+      },
+      {
+        "src": "/images/projects/pos-inventaris.png",
+        "alt": "Inventory menu with item management, stock cards, and stock counts"
+      }
+    ],
+    "tech": [
+      "Laravel",
+      "MySQL",
+      "Tailwind CSS"
+    ]
+  },
+  {
+    "slug": "chatbot-cs-247",
+    "cover": "/images/projects/1790736363.webp",
+    "category": "ai",
+    "title": "24/7 Customer Service Chatbot",
+    "summary": "An AI assistant that answers customers on WhatsApp and the web.",
+    "description": "An AI assistant on WhatsApp and the web that answers questions from potential clients at any time.",
+    "metaText": "An AI assistant on WhatsApp and the web that answers questions from potential clients at any time. An AI integration project by Firstudio."
+  },
+  {
+    "slug": "rekamin",
+    "cover": "/images/projects/rekamin.webp",
+    "category": "mobile",
+    "title": "Rekamin",
+    "summary": "An Android app that turns speech into tidy notes.",
+    "description": "A voice note app made by Firstudio. Users just talk, and Rekamin writes the title, the note, a summary, and a list of follow-ups.",
+    "client": "Firstudio product",
+    "industry": "Productivity",
+    "challenge": "Typing notes takes time and breaks your train of thought. Long meetings are hard to remember, tasks get missed, and notes end up scattered in many places.",
+    "solution": "We built an Android app that records speech, then uses AI to write it up as a note. Recording continues while the screen is locked, and the same notes can be opened on the web.",
+    "result": "Rekamin is available on Google Play. Every recording becomes a note with a summary and a list of follow-ups to check off.",
+    "featuresText": "From recording to a note that is ready to read again.",
+    "features": [
+      {
+        "title": "Notes from speech",
+        "text": "The title and the note are written automatically from the recording."
+      },
+      {
+        "title": "Summaries and follow-ups",
+        "text": "Every note has a summary and a task list you can check off or add to."
+      },
+      {
+        "title": "Automatic categories",
+        "text": "Notes go into a matching category, which users can still change."
+      },
+      {
+        "title": "Works offline",
+        "text": "Users can keep taking notes without a signal. Data syncs when the connection returns."
+      },
+      {
+        "title": "Two languages",
+        "text": "Available in Indonesian and English."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/images/projects/rekamin-beranda.webp",
+        "alt": "Rekamin home screen with a microphone button to start speaking"
+      },
+      {
+        "src": "/images/projects/rekamin-catatan.webp",
+        "alt": "A meeting note in Rekamin with a summary and follow-up list"
+      }
+    ],
+    "links": [
+      {
+        "label": "Get it on Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.khoirulanam.ainote"
+      },
+      {
+        "label": "Visit rekamin.com",
+        "url": "https://rekamin.com"
+      }
+    ]
+  },
+  {
+    "slug": "website-kelola-dapur",
+    "cover": "/images/projects/1783570590.webp",
+    "category": "system",
+    "title": "Kelola Dapur Website",
+    "summary": "Manages menus, stock, and daily kitchen needs.",
+    "description": "A kitchen management system for food businesses. Raw material stock, orders from different channels, and recipes are managed in one place."
+  },
+  {
+    "slug": "website-layanan-digital-masyarakat",
+    "cover": "/images/projects/1783570512.webp",
+    "category": "website",
+    "title": "Digital Community Services Website",
+    "summary": "A service and resident data portal for village governments.",
+    "description": "A single administration service center for village governments, built to make public services simpler for residents."
+  },
+  {
+    "slug": "website-panen-pro",
+    "cover": "/images/projects/1783570434.webp",
+    "category": "system",
+    "title": "Panen Pro Website",
+    "summary": "Records harvesters, attendance, and harvest targets.",
+    "description": "A farming information and management platform that connects farmers, collectors, and buyers, with growing guides based on weather data."
+  },
+  {
+    "slug": "website-pebeje",
+    "cover": "/images/projects/1783569857.webp",
+    "category": "system",
+    "title": "Pebeje Website",
+    "summary": "An information system for procurement and its documents.",
+    "description": "An information system for village officials to manage the procurement of goods and services, along with the required documents."
+  },
+  {
+    "slug": "website-jaritmas",
+    "cover": "/images/projects/1783569256.webp",
+    "category": "website",
+    "title": "Jaritmas Website",
+    "summary": "A website that supports village internet services.",
+    "description": "A website that supports village internet services.",
+    "metaText": "Jaritmas, a website supporting village internet services. One of the website projects built by Firstudio, a software house in Semarang."
+  },
+  {
+    "slug": "skmku-website-kelulusan-prodi-kesehatan-masyarakat",
+    "cover": "/images/projects/1783567125.webp",
+    "category": "system",
+    "title": "SKMKU (Public Health Graduation Website)",
+    "summary": "A thesis and diploma supplement system for the UDINUS Public Health program.",
+    "description": "An information system for managing theses and diploma supplements in the undergraduate Public Health program at Universitas Dian Nuswantoro."
+  },
+  {
+    "slug": "website-siprosemar",
+    "cover": "/images/projects/1783566963.webp",
+    "category": "system",
+    "title": "Siprosemar Website",
+    "summary": "Monitoring and evaluation of community health post (posyandu) services.",
+    "description": "A posyandu profile information system for monitoring and evaluating community health post services. The data supports health policy that fits what the community needs.",
+    "metaText": "A posyandu profile information system for monitoring and evaluating community health post services, supporting local health policy."
+  },
+  {
+    "slug": "analisa-asuransi-kebakaran",
+    "cover": "/images/projects/1783566150.webp",
+    "category": "system",
+    "title": "Fire Insurance Analysis",
+    "summary": "Simulation and comparison of fire insurance products.",
+    "description": "A tool for simulating and comparing insurance products from different providers.",
+    "metaText": "A tool for simulating and comparing fire insurance products from different providers. A web system built by Firstudio in Semarang."
+  },
+  {
+    "slug": "website-gym-no-limit",
+    "cover": "/images/projects/1783565970.webp",
+    "category": "website",
+    "title": "Gym No Limit Website",
+    "summary": "Information on training programs, facilities, and gym classes.",
+    "description": "A gym company profile covering training programs, facilities, classes, events, and contact details, so potential members find information quickly."
+  },
+  {
+    "slug": "website-pelaporan-insiden-keselamatan-pasien",
+    "cover": "/images/projects/1783565303.webp",
+    "category": "system",
+    "title": "Patient Safety Incident Reporting Website",
+    "summary": "A reporting center for internal and external incidents.",
+    "description": "An information system that serves as a single reporting center for patient safety incidents, both internal and external."
+  },
+  {
+    "slug": "website-kearifan-lokal-kandangan",
+    "cover": "/images/projects/1783565224.webp",
+    "category": "website",
+    "title": "Kandangan Local Heritage Website",
+    "summary": "Documentation, promotion, and sales of products from Kandangan.",
+    "description": "A site for documenting, promoting, and selling products connected to the local heritage of Kandangan."
+  },
+  {
+    "slug": "website-crm",
+    "cover": "/images/projects/1783565090.webp",
+    "category": "system",
+    "title": "CRM Website",
+    "summary": "Customer data and relationships in one central system.",
+    "description": "A Customer Relationship Management (CRM) system for managing customer interactions, data, and relationships in one place."
+  },
+  {
+    "slug": "eling-bening",
+    "cover": "/images/projects/1775570440.webp",
+    "category": "system",
+    "title": "Eling Bening Ticketing and Booking Website",
+    "summary": "Entrance tickets, pool tickets, and resort booking.",
+    "description": "An information and reservation system for a tourist destination in Ambarawa. Visitors can buy entrance and pool tickets, and book the resort."
+  },
+  {
+    "slug": "saga-seragam",
+    "cover": "/images/projects/1775570464.webp",
+    "category": "website",
+    "title": "Saga Seragam Company Profile",
+    "summary": "Profile of a uniform supplier for institutions and companies.",
+    "description": "A company profile for a uniform supplier serving government agencies, health facilities, schools, and corporations."
+  },
+  {
+    "slug": "sazime-print",
+    "cover": "/images/projects/1771395667.webp",
+    "category": "system",
+    "title": "SAZIME Print",
+    "summary": "Catalog and custom orders for a printing business.",
+    "description": "A printing website with a product management system, from the catalog to custom orders."
+  },
+  {
+    "slug": "sazime-company-profile",
+    "cover": "/images/projects/1771395292.webp",
+    "category": "website",
+    "title": "SAZIME Company Profile",
+    "summary": "A one-page profile with identity, services, and contact details.",
+    "description": "A company profile landing page that sums up the identity, services, and strengths of SAZIME on one page."
+  },
+  {
+    "slug": "cms-landing-sazime",
+    "cover": "/images/projects/1771394714.webp",
+    "category": "system",
+    "title": "Sazime Company Profile CMS",
+    "summary": "Build pages with drag-and-drop, no coding needed.",
+    "description": "A drag-and-drop CMS for arranging text, images, contact forms, and buttons on a company profile page without coding."
+  },
+  {
+    "slug": "website-solusi-percetakan-alat-tulis",
+    "cover": "/images/projects/1767346894.webp",
+    "category": "website",
+    "title": "Printing & Stationery Services Website",
+    "summary": "Digital printing, offset printing, and stationery on one website.",
+    "description": "A website for digital and offset printing services, as well as office and school stationery."
+  },
+  {
+    "slug": "website-haji-qurban-makkah",
+    "cover": "/images/projects/1763795464.webp",
+    "category": "website",
+    "title": "Haji Qurban Makkah Website",
+    "summary": "Online booking for hajj and qurban services.",
+    "description": "Online booking for hajj and qurban services.",
+    "metaText": "Haji Qurban Makkah, a website for booking hajj and qurban services online. Built by Firstudio, a software house in Semarang."
+  },
+  {
+    "slug": "crmfirstudioid",
+    "cover": "/images/projects/1763688584.webp",
+    "category": "website",
+    "title": "Wisesa Photography Website",
+    "summary": "A portfolio gallery and photography services.",
+    "description": "A professional photography portfolio gallery showing selected work and service details.",
+    "metaText": "The Wisesa Photography website: a professional portfolio gallery showing selected work and service details. Built by Firstudio in Semarang."
+  }
+]

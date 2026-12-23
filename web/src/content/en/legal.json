@@ -1,0 +1,129 @@
+{
+  "privacy": {
+    "title": "Privacy Policy",
+    "text": "What data we collect through this site, what we use it for, and the choices you have.",
+    "updated": "Last updated: 22 December 2026",
+    "intro": "This policy applies to firstudio.id. Firstudio operates under CV Protika Komputindo, which is responsible for the personal data you send through this site.",
+    "sections": [
+      {
+        "title": "1. Data we collect",
+        "body": [
+          [
+            {
+              "title": "Contact form data",
+              "text": "Your name, company, email, phone number, the services you need, and your message."
+            },
+            {
+              "title": "Subscription email",
+              "text": "The email address you enter to receive news from us."
+            },
+            {
+              "title": "Technical data",
+              "text": "IP address, browser type, and pages visited."
+            }
+          ]
+        ]
+      },
+      {
+        "title": "2. How we use your data",
+        "body": [
+          "We use your data to reply to messages, prepare consultations and proposals, and send news if you subscribe. Technical data is used to keep the site secure and improve it."
+        ]
+      },
+      {
+        "title": "3. Third-party services",
+        "body": [
+          "We do not sell your personal data. Some features use third-party services that have their own privacy policies.",
+          [
+            {
+              "title": "WhatsApp",
+              "text": "When you choose to contact us through WhatsApp."
+            },
+            {
+              "title": "Google Maps",
+              "text": "When you choose to show the office map."
+            },
+            {
+              "title": "Meta Pixel",
+              "text": "To measure ads, only if you accept marketing cookies."
+            }
+          ]
+        ]
+      },
+      {
+        "title": "4. Storage and security",
+        "body": [
+          "We keep data for as long as it is needed for the purposes above or as required by law. Only team members who need the data may open it."
+        ]
+      },
+      {
+        "title": "5. Your rights",
+        "body": [
+          "Under Indonesian Law Number 27 of 2022 on Personal Data Protection, you may ask for a copy of your data, correct it, delete it, or withdraw consent you have given."
+        ]
+      },
+      {
+        "title": "6. Changes to this policy",
+        "body": [
+          "If this policy changes, we will show the latest version and its date on this page."
+        ]
+      },
+      {
+        "title": "7. Contact us",
+        "body": [
+          "Send your request to admin@firstudio.id or WhatsApp 085117494221. We reply during working hours, Monday to Friday, 09:00 to 18:00 WIB (UTC+7)."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "text": "The terms for using the firstudio.id website and requesting a consultation with us.",
+    "updated": "Last updated: 22 December 2026",
+    "intro": "By using this site, you agree to the terms below. The site is run by Firstudio, which operates under CV Protika Komputindo.",
+    "sections": [
+      {
+        "title": "1. Using this site",
+        "body": [
+          "You may open and share pages on this site. You may not disrupt the site, try to access its systems without permission, or send other people's data without their consent."
+        ]
+      },
+      {
+        "title": "2. Consultations and proposals",
+        "body": [
+          "The first consultation is free and carries no obligation. Information on this site is not a formal offer. Project scope, cost, and schedule are set out in a separate written agreement."
+        ]
+      },
+      {
+        "title": "3. Intellectual property",
+        "body": [
+          "The text, design, and Firstudio logo on this site belong to us. Client names, logos, and product screens belong to their respective owners."
+        ]
+      },
+      {
+        "title": "4. Links to other sites",
+        "body": [
+          "This site links to other sites, including our products DaycareAI and Rekamin. Each site has its own terms."
+        ]
+      },
+      {
+        "title": "5. Limits of responsibility",
+        "body": [
+          "Blog articles provide general information. Get advice that fits your company's situation before making decisions based on them."
+        ]
+      },
+      {
+        "title": "6. Governing law",
+        "body": [
+          "These terms are governed by the laws of the Republic of Indonesia."
+        ]
+      },
+      {
+        "title": "7. Changes and contact",
+        "body": [
+          "The latest version of these terms is always on this page. For questions, contact admin@firstudio.id or WhatsApp 085117494221."
+        ]
+      }
+    ]
+  }
+}

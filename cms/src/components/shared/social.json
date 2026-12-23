@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_socials",
+  "info": {
+    "displayName": "Media sosial",
+    "icon": "globe"
+  },
+  "options": {},
+  "config": {
+    "metadatas": {
+      "url": {
+        "edit": {
+          "label": "Alamat profil",
+          "description": "Alamat lengkap, misalnya https://www.instagram.com/nama"
+        },
+        "list": {
+          "label": "Alamat profil"
+        }
+      }
+    }
+  },
+  "attributes": {
+    "url": {
+      "type": "string",
+      "regex": "^https://\\S+$",
+      "required": true
+    }
+  }
+}

@@ -24,7 +24,7 @@ export function HeroArt({ className }: { className: string }) {
         alt=""
         fill
         preload
-        sizes="(min-width: 1280px) 640px, (min-width: 768px) 46vw, 90vw"
+        sizes="(min-width: 1536px) 704px, (min-width: 1280px) 640px, (min-width: 1024px) 46vw, (min-width: 768px) 620px, 90vw"
         className="object-contain"
       />
       <svg aria-hidden viewBox="0 0 916 900" className="absolute inset-0 size-full">

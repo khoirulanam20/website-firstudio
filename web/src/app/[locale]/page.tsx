@@ -30,17 +30,17 @@ export default async function HomePage() {
   return (
     <>
       <section className="overflow-hidden bg-navy">
-        <div className="wrap md:grid md:h-[446px] md:grid-cols-[372fr_316fr] lg:h-auto lg:min-h-[560px] lg:grid-cols-[1.35fr_1fr] xl:min-h-[642px] xl:grid-cols-[660px_minmax(0,1fr)]">
-          <div className="pt-6 md:pt-14 lg:pt-24 xl:pt-[133px]">
-            <h1 className="text-[34px] leading-[1.23] font-bold tracking-[-0.01em] text-white md:text-[36px] lg:text-[44px] xl:text-[52px]">
+        <div className="wrap flex min-h-[calc(100svh-var(--header-h))] flex-col md:max-lg:landscape:grid md:max-lg:landscape:grid-cols-[372fr_316fr] md:max-lg:landscape:items-center lg:grid lg:min-h-[max(520px,calc(100svh-var(--header-h)))] lg:grid-cols-[1.35fr_1fr] lg:items-center xl:grid-cols-[660px_minmax(0,1fr)]">
+          <div className="pt-6 md:pt-14 md:max-lg:landscape:py-10 lg:py-10">
+            <h1 className="text-[34px] leading-[1.23] font-bold tracking-[-0.01em] text-white md:text-[48px] md:max-lg:landscape:text-[36px] lg:text-[44px] xl:text-[52px]">
               {home.title}
             </h1>
-            <p className="t-lead mt-5 max-w-[520px] text-on-navy md:max-w-[340px] lg:max-w-[520px]">{home.text}</p>
+            <p className="t-lead mt-5 max-w-[520px] text-on-navy">{home.text}</p>
             <ButtonLink href={localePath(locale, "/solusi")} variant="white" className="mt-7">
               {cta.seeSolutions}
             </ButtonLink>
           </div>
-          <HeroArt className="relative mx-auto h-[310px] w-full max-w-[420px] md:-ml-7 md:h-[430px] md:w-[calc(100%+28px)] md:max-w-none lg:-mr-10 lg:-ml-5 lg:h-full lg:w-auto xl:-mr-20" />
+          <HeroArt className="relative mx-auto min-h-[310px] w-full max-w-[420px] flex-1 md:max-w-[620px] lg:-mr-10 lg:-ml-5 lg:h-full lg:max-h-[760px] lg:w-auto lg:max-w-none xl:-mr-20 2xl:-mr-36" />
         </div>
       </section>
 

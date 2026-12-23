@@ -1,5 +1,6 @@
 import { isLimited } from "@/lib/rate-limit";
 import { createEntry } from "@/lib/strapi";
+import { isHuman } from "@/lib/turnstile";
 import { isEmail } from "@/lib/validation";
 
 export async function POST(request: Request) {
@@ -11,6 +12,7 @@ export async function POST(request: Request) {
   if (!isEmail(email)) return Response.json({ ok: false, fields: ["email"] }, { status: 422 });
 
   if (isLimited(request, "newsletter")) return Response.json({ ok: false }, { status: 429 });
+  if (!(await isHuman(body["cf-turnstile-response"], "newsletter"))) return Response.json({ ok: false }, { status: 403 });
 
   const sent = await createEntry("subscribers", {
     email,

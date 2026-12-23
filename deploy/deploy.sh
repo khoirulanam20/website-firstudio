@@ -11,10 +11,11 @@ if [ ! -f .env ]; then
   while grep -q '=.*ACAK' .env; do
     sed -i "0,/\(=.*\)ACAK/s//\1$(openssl rand -hex 32)/" .env
   done
-  stop "Berkas .env sudah dibuat. Isi domain, email, dan SMTP di dalamnya, lalu jalankan lagi: bash deploy.sh"
+  stop "Berkas .env sudah dibuat. Isi domain, email, SMTP, dan Turnstile di dalamnya, lalu jalankan lagi: bash deploy.sh"
 fi
 set -a; . ./.env; set +a
 [ -n "${ACME_EMAIL:-}" ] || stop "ACME_EMAIL di .env masih kosong."
+[ -n "${TURNSTILE_SECRET:-}" ] || stop "TURNSTILE_SECRET di .env masih kosong. Tanpa itu semua formulir ditolak."
 case "$WEB_URL" in https://*[!/]) ;; *) stop "WEB_URL harus diawali https:// dan tanpa garis miring di akhir." ;; esac
 
 mkdir -p backups && chmod 700 backups

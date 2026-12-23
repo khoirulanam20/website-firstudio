@@ -4,12 +4,14 @@ import { useId, useState } from "react";
 import type { Locale } from "@/lib/i18n";
 import type { Ui } from "@/lib/types";
 import { isEmail } from "@/lib/validation";
+import { useTurnstile } from "./turnstile";
 
 type Status = "idle" | "sending" | "ok" | "invalid" | "failed";
 
 export function Newsletter({ text, locale }: { text: Ui["footer"]; locale: Locale }) {
   const [status, setStatus] = useState<Status>("idle");
   const messageId = useId();
+  const { container, visible, prepare, getToken, reset } = useTurnstile("newsletter", locale, "dark");
   const error = status === "invalid" || status === "failed";
   const message = { ok: text.ok, invalid: text.errEmail, failed: text.errFail, idle: "", sending: "" }[status];
 
@@ -25,17 +27,21 @@ export function Newsletter({ text, locale }: { text: Ui["footer"]; locale: Local
       return;
     }
     setStatus("sending");
-    const response = await fetch("/api/newsletter", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, website: data.get("website"), locale }),
-    }).catch(() => null);
+    const token = await getToken();
+    const response = token
+      ? await fetch("/api/newsletter", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email, website: data.get("website"), locale, "cf-turnstile-response": token }),
+        }).catch(() => null)
+      : null;
+    reset();
     if (response?.ok) form.reset();
     setStatus(response?.ok ? "ok" : "failed");
   }
 
   return (
-    <form method="post" noValidate onSubmit={onSubmit} className="mt-4">
+    <form method="post" noValidate onSubmit={onSubmit} onFocus={prepare} className="mt-4">
       <div
         className={`flex h-11 items-center border bg-white/20 pr-1 has-[input:focus-visible]:border-white lg:h-10 ${error ? "border-red-300" : "border-transparent"}`}
       >
@@ -62,6 +68,7 @@ export function Newsletter({ text, locale }: { text: Ui["footer"]; locale: Local
           </svg>
         </button>
       </div>
+      <div ref={container} className={visible ? "mt-3" : undefined} />
       <p
         id={messageId}
         role="status"

@@ -22,6 +22,10 @@ if (-not (Test-Path .env.lokal)) {
   [IO.File]::WriteAllLines("$PSScriptRoot\.env.lokal", $baris)
 }
 
+# Tanpa secret, web tetap jalan tetapi semua kiriman formulir ditolak.
+$tanpaTurnstile = -not (Select-String -Path .env.lokal -Pattern '^TURNSTILE_SECRET=.*\w' -Quiet)
+if ($tanpaTurnstile) { $env:TURNSTILE_SECRET = 'belum-diisi' }
+
 if ($Aksi -eq 'stop') { Invoke-Compose stop; return }
 
 $punyaKita = docker ps --filter 'name=firstudio-lokal-cms' --format '{{.Names}}'
@@ -51,3 +55,4 @@ Write-Host ''
 Write-Host 'Web    http://localhost:3000' -ForegroundColor Green
 Write-Host 'CMS    http://localhost:1337/admin' -ForegroundColor Green
 Write-Host 'Email  http://localhost:8025' -ForegroundColor Green
+if ($tanpaTurnstile) { Write-Warning 'TURNSTILE_SECRET di deploy\.env.lokal belum diisi, jadi semua kiriman formulir ditolak.' }

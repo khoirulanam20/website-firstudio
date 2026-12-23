@@ -50,6 +50,9 @@ services:
       STRAPI_WRITE_TOKEN: ${WEB_FORM_TOKEN:?isi di .env}
       PREVIEW_SECRET: ${PREVIEW_SECRET:?isi di .env}
       REVALIDATE_SECRET: ${REVALIDATE_SECRET:?isi di .env}
+      TURNSTILE_SECRET: ${TURNSTILE_SECRET:?isi di .env}
+      # Token dari alamat lain ditolak.
+      TURNSTILE_HOSTNAMES: ${WEB_DOMAINS}
       # Dibaca juga saat halaman dibuat ulang, bukan hanya saat build.
       SITE_NOINDEX: ${SITE_NOINDEX:-}
     healthcheck:

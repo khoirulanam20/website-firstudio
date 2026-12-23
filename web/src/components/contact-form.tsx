@@ -8,6 +8,7 @@ import { invalidContactFields, limits, needKeys, type ContactField, type Contact
 import { Button, buttonStyles } from "./button";
 import { CloseIcon } from "./icon";
 import { useSite } from "./site-context";
+import { useTurnstile } from "./turnstile";
 
 type Status = "idle" | "sending" | "invalid" | "failed" | "sent";
 const inputStyle =
@@ -15,6 +16,7 @@ const inputStyle =
 
 export function ContactForm({ text, locale }: { text: Ui["contact"]; locale: Locale }) {
   const { whatsapp } = useSite();
+  const { container, visible, prepare, getToken, reset } = useTurnstile("contact", locale, "light");
   const [status, setStatus] = useState<Status>("idle");
   const [invalid, setInvalid] = useState<ContactField[]>([]);
   const id = useId();
@@ -47,11 +49,15 @@ export function ContactForm({ text, locale }: { text: Ui["contact"]; locale: Loc
       return;
     }
     setStatus("sending");
-    const response = await fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...input, website: value("website"), locale }),
-    }).catch(() => null);
+    const token = await getToken();
+    const response = token
+      ? await fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...input, website: value("website"), locale, "cf-turnstile-response": token }),
+        }).catch(() => null)
+      : null;
+    reset();
     if (response?.ok) {
       form.reset();
       track("generate_lead", { needs: input.needs.join(",") });
@@ -95,7 +101,7 @@ export function ContactForm({ text, locale }: { text: Ui["contact"]; locale: Loc
 
   return (
     <>
-      <form method="post" noValidate onSubmit={onSubmit} className="flex flex-col gap-6">
+      <form method="post" noValidate onSubmit={onSubmit} onFocus={prepare} className="flex flex-col gap-6">
         {status === "invalid" && invalid.length > 0 && (
           <Alert title={invalid.length === 1 ? text.errTitleOne : fill(text.errTitle, { n: invalid.length })}>
             {fill(text.errText, { fields: fieldNames ?? "" })}
@@ -147,15 +153,18 @@ export function ContactForm({ text, locale }: { text: Ui["contact"]; locale: Loc
 
         <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />
 
-        <div className="flex flex-col gap-3 md:flex-row md:gap-4">
-          <Button type="submit" disabled={status === "sending"}>
-            {status === "sending" ? text.sending : status === "failed" ? text.retry : text.send}
-          </Button>
-          {status === "failed" && (
-            <a href={whatsapp} target="_blank" rel="noopener" className={buttonStyles.outline}>
-              {text.whatsapp}
-            </a>
-          )}
+        <div>
+          <div ref={container} className={visible ? "mb-6 max-w-[300px]" : undefined} />
+          <div className="flex flex-col gap-3 md:flex-row md:gap-4">
+            <Button type="submit" disabled={status === "sending"}>
+              {status === "sending" ? text.sending : status === "failed" ? text.retry : text.send}
+            </Button>
+            {status === "failed" && (
+              <a href={whatsapp} target="_blank" rel="noopener" className={buttonStyles.outline}>
+                {text.whatsapp}
+              </a>
+            )}
+          </div>
         </div>
       </form>
       {status === "sent" && (

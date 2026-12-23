@@ -19,12 +19,14 @@ Hanya Caddy yang terbuka ke internet.
 ```bash
 cd deploy
 bash deploy.sh        # membuat .env berisi kunci acak, lalu berhenti
-nano .env          # isi domain, ACME_EMAIL, dan SMTP
+nano .env          # isi domain, ACME_EMAIL, SMTP, dan TURNSTILE_SECRET
 bash deploy.sh        # memasang semuanya dan mengisi CMS
 ```
 
 Setelah itu langsung buka `https://<CMS_DOMAIN>/admin` dan buat akun pertama. **Siapa pun yang lebih dulu membukanya menjadi Super Admin**, jadi jangan ditunda.
 Lalu isi **Pengaturan > Penerima pesan formulir**, terbitkan, dan coba kirim formulir.
+
+Formulir dijaga Cloudflare Turnstile. Di dashboard Cloudflare, buka **Turnstile > widget-nya**, salin **Secret key** ke `TURNSTILE_SECRET`, dan tambahkan alamat web ke daftar **Hostname**. Token hanya diterima dari alamat di `WEB_DOMAINS`. Kalau formulir selalu gagal, lihat alasannya di `docker compose logs web`.
 
 Simpan salinan `.env` di tempat aman, misalnya pengelola kata sandi. Backup tidak menyertakannya.
 
@@ -46,7 +48,7 @@ Kalau tim sempat mengubah isi langsung di database, jalankan `bash refresh.sh`.
    - `WEB_DOMAINS='firstudio.id, www.firstudio.id'`
    - `WEB_URL=https://firstudio.id`
    - `SITE_NOINDEX=` (**kosong**)
-3. Arahkan DNS ke VPS, lalu jalankan `bash deploy.sh`.
+3. Tambahkan `firstudio.id` ke daftar **Hostname** widget Turnstile. Arahkan DNS ke VPS, lalu jalankan `bash deploy.sh`.
 4. Cek: `curl -sI https://firstudio.id | grep -i x-robots-tag` harus kosong.
 5. Lanjutkan daftar cek di [web/docs/SEO.md](../web/docs/SEO.md).
 

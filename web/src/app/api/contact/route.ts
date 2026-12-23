@@ -1,5 +1,6 @@
 import { isLimited } from "@/lib/rate-limit";
 import { createEntry } from "@/lib/strapi";
+import { isHuman } from "@/lib/turnstile";
 import { labels } from "@/lib/ui";
 import { invalidContactFields, limits, needKeys, type ContactInput } from "@/lib/validation";
 
@@ -27,6 +28,7 @@ export async function POST(request: Request) {
   if (fields.length) return Response.json({ ok: false, fields }, { status: 422 });
 
   if (isLimited(request, "contact")) return Response.json({ ok: false }, { status: 429 });
+  if (!(await isHuman(body["cf-turnstile-response"], "contact"))) return Response.json({ ok: false }, { status: 403 });
 
   const sent = await createEntry("contact-messages", {
     ...input,
